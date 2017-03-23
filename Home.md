@@ -9,3 +9,7 @@ Welcome to the op_practice_book wiki!
 ## 系统
 
 [ubuntu常见问题](https://github.com/BillWang139967/op_practice_book/wiki/ubuntu)
+
+## 命令
+
+[top和ps中的cpu含义](https://github.com/BillWang139967/op_practice_book/wiki/cpu_pstop)
