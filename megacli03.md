@@ -39,25 +39,24 @@ the requested command.
 Exit Code: 0x26
 
 扫描外来配置的个数：
-# /opt/MegaRAID/MegaCli/MegaCli64 -cfgforeign -scan -a0       
-                                     
+```
+# /opt/MegaRAID/MegaCli/MegaCli64 -cfgforeign -scan -a0                                            
 There are 1 foreign configuration(s) on controller 0.
-
 Exit Code: 0x00
- 
+```
+
 清除外来配置：
-# /opt/MegaRAID/MegaCli/MegaCli64 -cfgforeign -clear -a0
-                                     
+```
+# /opt/MegaRAID/MegaCli/MegaCli64 -cfgforeign -clear -a0                                  
 Foreign configuration 0 is cleared on controller 0.
-
 Exit Code: 0x00
-
+```
 再次扫描外来配置的个数：
-# /opt/MegaRAID/MegaCli/MegaCli64 -cfgforeign -scan -a0 
-                                     
+```
+# /opt/MegaRAID/MegaCli/MegaCli64 -cfgforeign -scan -a0                                   
 There is no foreign configuration on controller 0.
-
 Exit Code: 0x00
+```
 
 创建Raid0
 ```
@@ -78,5 +77,7 @@ MegaCli操作1---创建与删除raid0
 删除指定的raid组(Target Id: 0)的raid组，可以通过上面的“查看逻辑盘详细信息”得到。
 
 查看硬盘的重建情况：
+```
 # /opt/MegaRAID/MegaCli/MegaCli64 -PDRbld -ProgDsply -PhysDrv [12:7] -aALL
 Device(Encl-12 Slot-7) is not in rebuild process
+```
