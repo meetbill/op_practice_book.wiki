@@ -25,9 +25,10 @@ $/opt/MegaRAID/MegaCli/MegaCli64 -PDList -a0
 $/opt/MegaRAID/MegaCli/MegaCli64 -LdPdInfo -aALL 
 ```
 查看单个盘的详细信息
+```
 # /opt/MegaRAID/MegaCli/MegaCli64 -pdInfo -PhysDrv[32:3] -aALL                                    
 Adapter 0: Device at Enclosure - 32, Slot - 3 is not found.
-
+```
 
 像我新增加的硬盘就是 [32:2] 
 MegaCli操作1---创建与删除raid0
@@ -37,6 +38,8 @@ The specified physical disk does not have the appropriate attributes to complete
 the requested command.
 
 Exit Code: 0x26
+
+## 对外来配置进行处理
 
 扫描外来配置的个数：
 ```
@@ -58,7 +61,7 @@ There is no foreign configuration on controller 0.
 Exit Code: 0x00
 ```
 
-创建Raid0
+## 创建Raid0
 ```
 #/opt/MegaRAID/MegaCli/MegaCli64 -CfgLdAdd -r0[8:15] WB RA Direct CachedBadBBU -strpsz256 -a0 -Nolog
 ```                                     
