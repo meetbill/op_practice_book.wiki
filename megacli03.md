@@ -75,7 +75,7 @@ MegaCli操作1---创建与删除raid0
 
 ## 删除阵列：
 ```
-# /opt/MegaRAID/MegaCli/MegaCli6  -cfglddel  -L0 -a0
+# /opt/MegaRAID/MegaCli/MegaCli64  -cfglddel  -L0 -a0
 ```
 删除指定的raid组(Target Id: 0)的raid组，可以通过上面的“查看逻辑盘详细信息”得到。
 
