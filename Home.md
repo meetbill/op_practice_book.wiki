@@ -6,6 +6,7 @@ Welcome to the op_practice_book wiki!
 > * [关机状态拔出单盘raid0的硬盘](https://github.com/BillWang139967/op_practice_book/wiki/megacli01)
 > * [开机状态拔出单盘raid0的硬盘](https://github.com/BillWang139967/op_practice_book/wiki/megacli02)
 > * [在线创建和删除raid0阵列](https://github.com/BillWang139967/op_practice_book/wiki/megacli03)
+> * [raid 和linux 磁盘顺序](https://github.com/BillWang139967/op_practice_book/wiki/raid_order)
 
 ## 系统
 
