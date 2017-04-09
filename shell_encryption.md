@@ -18,10 +18,6 @@ $gzexe shell_script.sh
 ```
 $gzexe -d shell_script.sh(已经加密的文件)
 ```
-### 优缺点
-
-优点:跨系统运行方便
-
 ## shc
 
 ### 安装
@@ -34,12 +30,23 @@ make
 sudo make install
 ```
 
-## 加密
+### 加密
 
 ```
 $shc -f shell_script.sh -o exec_file
 ```
-## 解密
+参数说明
+```
+    -e date (指定过期时间)
+    -m message  (指定过期提示的信息)
+    -f  script_name (指定要编译的shell路径)
+    -r  relax security  (在不同操作系统执行)
+    -v  Verbose compilation (输出编译的详细情况)
+    #使用样例
+    shc -r -f shell.sh # 生成的shell.sh.x是加密的可执行脚本,shell.sh.x.c是c的源代码
+    shc -e 28/09/2016 -m "过期了" -f shell.sh
+```
+### 解密
 
 shc解密工具:https://github.com/yanncam/UnSHc
 
