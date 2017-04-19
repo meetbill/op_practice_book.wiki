@@ -10,7 +10,8 @@ Welcome to the op_practice_book wiki!
 
 ## 系统
 
-[ubuntu常见问题](https://github.com/BillWang139967/op_practice_book/wiki/ubuntu)
+> * [ubuntu常见问题](https://github.com/BillWang139967/op_practice_book/wiki/ubuntu)
+> * [windows](https://github.com/BillWang139967/op_practice_book/wiki/windows)
 
 ## 命令
 
@@ -23,3 +24,4 @@ Welcome to the op_practice_book wiki!
 ## 编程
 
 [shell 加密](https://github.com/BillWang139967/op_practice_book/wiki/shell_encryption)
+
