@@ -16,7 +16,7 @@ Welcome to the op_practice_book wiki!
 ## 命令
 
 > * [top和ps中的cpu含义](https://github.com/BillWang139967/op_practice_book/wiki/cpu_pstop)
-> * [避免’sudo echo x >’ 时’Permission denied’](https://github.com/BillWang139967/op_practice_book/wiki/cpu_pstop)
+> * [避免’sudo echo x >’ 时’Permission denied’](https://github.com/BillWang139967/op_practice_book/wiki/sudo)
 
 ## 云计算
 
