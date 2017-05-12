@@ -1,5 +1,7 @@
 Welcome to the op_practice_book wiki!
 
+注:打印成pdf时，每行英文字符为64，编写文档时要注意，减少错版现象
+
 [常用技巧](https://github.com/BillWang139967/op_practice_book/wiki/skill)
 
 ## raid0 热插拔
