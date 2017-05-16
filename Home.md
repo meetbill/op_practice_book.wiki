@@ -15,6 +15,7 @@ Welcome to the op_practice_book wiki!
 
 > * [ubuntu常见问题](https://github.com/BillWang139967/op_practice_book/wiki/ubuntu)
 > * [windows](https://github.com/BillWang139967/op_practice_book/wiki/windows)
+> * [Centos](https://github.com/BillWang139967/op_practice_book/wiki/centos)
 
 ## 命令
 
