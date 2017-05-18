@@ -32,3 +32,7 @@ Welcome to the op_practice_book wiki!
 
 [shell 加密](https://github.com/BillWang139967/op_practice_book/wiki/shell_encryption)
 
+## 日常使用工具
+
+> * [IDC 机房测速](https://github.com/sivel/speedtest-cli)
+> * [Vim IDE](https://github.com/BillWang139967/Vim)
