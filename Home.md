@@ -26,7 +26,8 @@ Welcome to the op_practice_book wiki!
 
 ## 云计算
 
-[docker](https://github.com/BillWang139967/op_practice_book/wiki/docker)
+> * [docker](https://github.com/BillWang139967/op_practice_book/wiki/docker)
+> * [openstack](https://github.com/BillWang139967/op_practice_book/wiki/openstack)
 
 ## 编程
 
