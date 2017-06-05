@@ -7,3 +7,4 @@
 
 > * [devstack](https://docs.openstack.org/developer/devstack/)
 > * [rdo](https://www.rdoproject.org/install/quickstart/)
+> * [官方安装手册](https://docs.openstack.org/)
