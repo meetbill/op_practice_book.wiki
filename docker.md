@@ -5,6 +5,12 @@ Docker daemon日志的位置，根据系统不同各不相同。
 * CentOS - /var/log/daemon.log | grep docker
 * Red Hat Enterprise Linux Server - /var/log/messages | grep docker
 
+## 导入导出镜像
+
+导出 #docker save -o centos.tar imagesid 
+
+导出 #docker load -i centos.tar
+
 ## 常见问题
 
 ### ip转发功能
