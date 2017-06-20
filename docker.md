@@ -19,7 +19,14 @@ meetbill@Linux:~$ docker pull mysql:5.6
 运行容器
 ```
 meetbill@Linux:~$mkdir mysql;cd mysql
-meetbill@Linux:~/mysql$ docker run -p 3306:3306 --name mymysql -v $PWD/conf/my.cnf:/etc/mysql/my.cnf -v $PWD/logs:/logs -v $PWD/data:/mysql_data -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
+meetbill@Linux:~/mysql$ docker run -d \
+--restart always \
+-p 3306:3306 \
+--name mymysql \
+-v $PWD/conf/my.cnf:/etc/mysql/my.cnf \
+-v $PWD/logs:/logs \
+-v $PWD/data:/mysql_data \
+-e MYSQL_ROOT_PASSWORD=123456  mysql:5.6
 ```
 命令说明：
 > * -p 3306:3306：将容器的3306端口映射到主机的3306端口
