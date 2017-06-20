@@ -5,11 +5,28 @@ Docker daemon日志的位置，根据系统不同各不相同。
 * CentOS - /var/log/daemon.log | grep docker
 * Red Hat Enterprise Linux Server - /var/log/messages | grep docker
 
-## 导入导出镜像
+## 应用
+### mysql
+**(1)拉取镜像**
+这里我们拉取官方的镜像,标签为5.6
 
-导出 #docker save -o centos.tar imagesid 
+meetbill@Linux:~$ docker pull mysql:5.6
 
-导出 #docker load -i centos.tar
+等待下载完成后，我们就可以在本地镜像列表里查到REPOSITORY为mysql,标签为5.6的镜像。
+
+**(2)使用mysql镜像**
+
+运行容器
+```
+meetbill@Linux:~$mkdir mysql;cd mysql
+meetbill@Linux:~/mysql$ docker run -p 3306:3306 --name mymysql -v $PWD/conf/my.cnf:/etc/mysql/my.cnf -v $PWD/logs:/logs -v $PWD/data:/mysql_data -e MYSQL_ROOT_PASSWORD=123456 -d mysql:5.6
+```
+命令说明：
+-p 3306:3306：将容器的3306端口映射到主机的3306端口
+-v $PWD/conf/my.cnf:/etc/mysql/my.cnf：将主机当前目录下的conf/my.cnf挂载到容器的/etc/mysql/my.cnf
+-v $PWD/logs:/logs：将主机当前目录下的logs目录挂载到容器的/logs
+-v $PWD/data:/mysql_data：将主机当前目录下的data目录挂载到容器的/mysql_data
+-e MYSQL_ROOT_PASSWORD=123456：初始化root用户的密码
 
 ## 常见问题
 
