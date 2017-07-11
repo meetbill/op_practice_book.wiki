@@ -64,3 +64,13 @@ yum -y install docker-io
 yum install device-mapper-*
 /etc/init.d/docker start
 ```
+**常见错误**
+```
+启动docker报错，错误log：
+INFO[0000] Listening for HTTP on unix (/var/run/docker.sock) 
+WARN[0000] You are running linux kernel version 2.6.32-431.el6.x86_64, which might be unstable running docker. Please upgrade your kernel to 3.10.0. 
+
+docker: relocation error: docker: symbol dm_task_get_info_with_deferred_remove, version Base not defined in file libdevmapper.so.1.02 with link time reference
+
+原因：是因为libdevmapper版本太旧，需要update【yum install device-mapper-*】 
+```
