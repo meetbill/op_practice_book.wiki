@@ -62,4 +62,5 @@ rpm --import /etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6
 yum -y install docker-io
 //更新device-mapper-libs
 yum install device-mapper-*
+/etc/init.d/docker start
 ```
