@@ -8,3 +8,4 @@
 > * [devstack](https://docs.openstack.org/developer/devstack/)
 > * [rdo](https://www.rdoproject.org/install/quickstart/)
 > * [官方安装手册](https://docs.openstack.org/)
+> * [openstack 实践](https://github.com/BillWang139967/op_practice_book/wiki/openstack_practice)
