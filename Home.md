@@ -39,5 +39,9 @@ Welcome to the op_practice_book wiki!
 > * [IDC 机房测速](https://github.com/sivel/speedtest-cli)
 > * [Vim IDE](https://github.com/BillWang139967/Vim)
 
+## 数据库
+
+> * [mariadb](https://github.com/BillWang139967/op_practice_book/wiki/mariadb)
+
 ## 存储
 > * [moosefs](https://github.com/BillWang139967/op_practice_book/wiki/moosefs)
