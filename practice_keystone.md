@@ -2,7 +2,8 @@
 
 ### 安装手册
 
-[官方keystone手册](https://docs.openstack.org/mitaka/zh_CN/install-guide-rdo/keystone.html)
+> * [安装 mariadb](https://github.com/BillWang139967/op_practice_book/wiki/mariadb)
+> * [官方keystone手册](https://docs.openstack.org/mitaka/zh_CN/install-guide-rdo/keystone.html)
 
 ### 安装中问题
 
