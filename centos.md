@@ -8,3 +8,9 @@ EFI启动，安装的时候就需要建立 /boot/efi 分区
 
 > * (1)进BIOS，把启动模式EFI改成Legacy
 > * (2)划分一个/boot/efi分区，挂载点/boot/efi，默认Efi System Partion类型（文件系统格式为FAT），大小200M，系统会自动强制为主分区
+
+### 查看网卡UUID
+虚拟机新增的网卡没有生成配置文件时可以使用
+```
+#nmcli con
+```
