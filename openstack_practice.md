@@ -1,4 +1,5 @@
 # openstack 实践
 
 > * [环境准备](https://github.com/BillWang139967/op_practice_book/wiki/practice_env)
-> * [keystone](https://github.com/BillWang139967/op_practice_book/wiki/practice_keystone)
+> * [认证服务 keystone](https://github.com/BillWang139967/op_practice_book/wiki/practice_keystone)
+> * [镜像服务 glance](https://github.com/BillWang139967/op_practice_book/wiki/practice_glance)
