@@ -23,3 +23,8 @@ python-crypto 安装失败
 # mv /usr/lib64/python2.7/site-packages/pycrypto* /tmp/
 # yum -y install python-crypto
 ```
+python2-requests 安装失败
+```
+根据yum中提示的版本号，通过pip安装对应的版本
+# pip install requests==2.11.1
+```
