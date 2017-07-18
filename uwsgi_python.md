@@ -4,6 +4,15 @@
 
 所以把python从2.6.6升级到了2.7.9
 
+编译2.7的时候必须要加上--enable-shared 生成动态库，否则会遇到wsgi不能编译的问题
+
+编译及安装
+```
+./configure --prefix=/usr/local/  –enable-shared CFLAGS=-fPIC  
+make  
+make install
+```
+
 最后重新编译了uwsgi让他加载了模块才搞定，大概如下
 ```
 mkdir /data/uwsgi
