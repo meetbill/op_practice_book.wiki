@@ -30,3 +30,7 @@ uwsgi --http :8001 --wsgi-file test.py
 http://IP:8001/
 ```
 看在网页上是否有Hello World
+
+## python2.6升级到2.7使用高版本django
+
+[注意事项](https://github.com/BillWang139967/op_practice_book/wiki/uwsgi_python)
