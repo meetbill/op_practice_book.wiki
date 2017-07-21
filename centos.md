@@ -1,6 +1,6 @@
 ## 常见问题
 
-### 分区时提示 You have not created a /boot/efi partition
+### 1 分区时提示 You have not created a /boot/efi partition
 
 EFI启动，安装的时候就需要建立 /boot/efi 分区
 
@@ -9,12 +9,12 @@ EFI启动，安装的时候就需要建立 /boot/efi 分区
 > * (1)进BIOS，把启动模式EFI改成Legacy
 > * (2)划分一个/boot/efi分区，挂载点/boot/efi，默认Efi System Partion类型（文件系统格式为FAT），大小200M，系统会自动强制为主分区
 
-### 查看网卡UUID
+### 2 查看网卡UUID
 虚拟机新增的网卡没有生成配置文件时可以使用
 ```
 #nmcli con
 ```
-### 从虚拟机硬盘文件.vmdk恢复数据
+### 3 从虚拟机硬盘文件.vmdk恢复数据
 
 使用`Disk Genius`可以直接打开虚拟硬盘文件并导出数据
 
