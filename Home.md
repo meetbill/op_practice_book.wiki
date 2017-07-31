@@ -1,4 +1,4 @@
-Welcome to the op_practice_book wiki!
+## 最顺手的工具就是最好的工具
 
 注:打印成pdf时，每行英文字符为64，编写文档时要注意，减少错版现象
 
