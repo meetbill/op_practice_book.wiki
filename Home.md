@@ -50,3 +50,7 @@
 
 ## 日志相关
 > * [ELK](https://github.com/BillWang139967/op_practice_book/wiki/ELK)
+
+## 自动化运维
+
+[自动化运维](https://github.com/BillWang139967/op_practice_book/wiki/auto_op)
