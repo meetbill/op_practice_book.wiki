@@ -1,8 +1,9 @@
 ## 最顺手的工具就是最好的工具
 
-注:打印成pdf时，每行英文字符为64，编写文档时要注意，减少错版现象
-
-[常用技巧](https://github.com/BillWang139967/op_practice_book/wiki/skill)
+编写文档时需要注意:
+* 打印成pdf时，每行英文字符为64，编写文档时要注意，减少错版现象
+* 文档使用 [vim ide](https://github.com/BillWang139967/Vim) 工具时保存时会自动更新目录
+* 文档标题不要使用 `xxxx:xxxxx` 形式标题，此形式创建的标题生成的目录无法进行跳转
 
 ## raid0 热插拔
 > * [raid](https://github.com/BillWang139967/op_practice_book/wiki/raid)
@@ -16,6 +17,7 @@
 > * [ubuntu常见问题](https://github.com/BillWang139967/op_practice_book/wiki/ubuntu)
 > * [windows](https://github.com/BillWang139967/op_practice_book/wiki/windows)
 > * [Centos](https://github.com/BillWang139967/op_practice_book/wiki/centos)
+> * [常用技巧](https://github.com/BillWang139967/op_practice_book/wiki/skill)
 
 ## 命令
 
