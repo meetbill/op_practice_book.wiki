@@ -47,6 +47,7 @@
 
 ## 存储
 > * [moosefs](https://github.com/BillWang139967/op_practice_book/wiki/moosefs)
+> * [ceph](https://github.com/BillWang139967/op_practice_book/wiki/ceph)
 
 ## 日志相关
 > * [ELK](https://github.com/BillWang139967/op_practice_book/wiki/ELK)
