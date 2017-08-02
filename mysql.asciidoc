@@ -1,0 +1,10 @@
+## 读取MYSQL数据库中某个表的第一行和最后一行数据
+
+读取第一行
+         select * frommytable order by IDasc limit 0,1
+
+读取最后一行
+           select * from mytable order by ID desclimit 0,1
+读取前100行
+          select * from mytable order byIDasc limit 0,100
+mytable即是要读取的表名，ID是要排序的对象。
