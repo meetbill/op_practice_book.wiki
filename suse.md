@@ -11,6 +11,6 @@ systemctl disable SuSEfirewall2.service
 sed -i 's/PasswordAuthentication no/PasswordAuthentication yes/' /etc/ssh/sshd_config
 
 # 启动sshd服务
-systemctl start sshd
+systemctl restart sshd
 systemctl enable sshd
 ```
