@@ -14,3 +14,19 @@ sed -i 's/PasswordAuthentication no/PasswordAuthentication yes/' /etc/ssh/sshd_c
 systemctl restart sshd
 systemctl enable sshd
 ```
+## suse本地源
+```
+# 只下载包
+zypper install --download-only <packagename>
+
+# 创建目录
+mkdir /tmp/meetbill
+
+# 将下载的包移动到创建的目录中(下载的包缓存载/var/cache/zypp/packages/目录)
+find /var/cache/zypp/packages/ -name "*.rpm" |  xargs -i cp {} /tmp/meetbill/
+
+--------------------------------------------------------------
+# 使用本地源
+zypper ar file:///tmp/meetbill local-sles
+zypper install <packagename>
+```
