@@ -17,6 +17,7 @@
 > * [ubuntu常见问题](https://github.com/BillWang139967/op_practice_book/wiki/ubuntu)
 > * [windows](https://github.com/BillWang139967/op_practice_book/wiki/windows)
 > * [Centos](https://github.com/BillWang139967/op_practice_book/wiki/centos)
+> * [suse](https://github.com/BillWang139967/op_practice_book/wiki/suse)
 > * [常用技巧](https://github.com/BillWang139967/op_practice_book/wiki/skill)
 
 ## 命令
