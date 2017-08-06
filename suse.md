@@ -5,7 +5,10 @@
 ```
 # 关闭防火墙 
 systemctl stop SuSEfirewall2.service
+systemctl stop SuSEfirewall2_init.service
+
 systemctl disable SuSEfirewall2.service
+systemctl disable SuSEfirewall2_init.service
 
 # 设置密码可以登陆
 sed -i 's/PasswordAuthentication no/PasswordAuthentication yes/' /etc/ssh/sshd_config
