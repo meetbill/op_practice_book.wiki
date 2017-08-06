@@ -30,3 +30,9 @@ find /var/cache/zypp/packages/ -name "*.rpm" |  xargs -i cp {} /tmp/meetbill/
 zypper ar file:///tmp/meetbill local-sles
 zypper install <packagename>
 ```
+## 文本界面与图形界面切换
+```
+开机为文本界面，由文本界面切换到图形界面   
+方法1：
+运行命令 #startx，需要先配置图形界面信息  
+```
