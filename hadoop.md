@@ -35,3 +35,10 @@ cp ./etc/hadoop/*.xml ./input   # 将配置文件作为输入文件
 ./bin/hadoop jar ./share/hadoop/mapreduce/hadoop-mapreduce-examples-*.jar grep ./input ./output 'dfs[a-z.]+'
 cat ./output/*          # 查看运行结果
 ```
+**启动失败时处理方法**
+
+若出现提示 “INFO metrics.MetricsUtil: Unable to obtain hostName java.net.UnknowHostException”，这需要执行如下命令修改 hosts 文件，为你的主机名增加IP映射：
+
+```
+sudo sh -c "echo 127.0.0.1 $HOSTNAME >> /etc/hosts"
+```
