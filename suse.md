@@ -63,6 +63,4 @@ nameserver=8.8.8.8
 nameserver=8.8.4.4
 ```
 
-rcnetwork restart  #重启网络
-service network restart #重启网络
-/etc/init.d/network restart #重启网络
+systemctl restart network#重启网络
