@@ -44,17 +44,17 @@ zypper install <packagename>
 1、设置ip地址
 ```
 vi /etc/sysconfig/network/ifcfg-eth0   #编辑配置文件
-BOOTPROTO='static'   #静态IP
-BROADCAST='192.168.21.255'   #广播地址
-IPADDR='192.168.21.172'   #IP地址
-NETMASK='255.255.255.0'   #子网掩码
-NETWORK='192.168.21.0'  #网络地址
-STARTMODE='auto'    #开机启动网络
+BOOTPROTO='static'   # 【静态IP】
+BROADCAST='192.168.21.255'   # 广播地址
+IPADDR='192.168.21.172'   # 【IP地址】
+NETMASK='255.255.255.0'   # 【子网掩码】
+NETWORK='192.168.21.0'  # 网络地址
+STARTMODE='auto'    # 【开机启动网络】
 ```
 2、设置网关
 ```
 vi /etc/sysconfig/network/routes #编辑文件
-default 192.168.21.2
+default 192.168.21.2 # 【网关】
 ```
 3、设置dns
 ```
