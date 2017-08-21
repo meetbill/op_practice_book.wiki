@@ -59,8 +59,7 @@ default 192.168.21.2 # 【网关】
 3、设置dns
 ```
 vi /etc/resolv.conf   #编辑文件
-nameserver=8.8.8.8
-nameserver=8.8.4.4
+nameserver 8.8.8.8
 ```
 
 systemctl restart network#重启网络
