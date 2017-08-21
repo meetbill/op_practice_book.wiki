@@ -9,6 +9,9 @@
 
 <!-- vim-markdown-toc -->
 ## 查看版本
+```
+cat /etc/SuSE-release
+```
 
 ## 安装完后需要操作
 
