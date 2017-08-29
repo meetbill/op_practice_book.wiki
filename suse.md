@@ -126,7 +126,7 @@ miimon 配置
 ifconfig 后 Mac 地址一样
 ```
 bond0     Link encap:Ethernet  HWaddr 00:0C:29:3D:83:CA  
-          inet addr:10.20.129.191  Bcast:10.20.129.255  Mask:255.255.255.128
+          inet addr:【配置的IP】  Bcast:【广播地址】  Mask:【子网掩码】
           inet6 addr: fe80::20c:29ff:fe3d:83ca/64 Scope:Link
           UP BROADCAST RUNNING 【MASTER】 MULTICAST  MTU:1500  Metric:1
           RX packets:3652 errors:0 dropped:1222 overruns:0 frame:0
