@@ -6,6 +6,8 @@
 * [suse 本地源](#suse-本地源)
 * [文本界面与图形界面切换](#文本界面与图形界面切换)
 * [配置网络](#配置网络)
+* [双网卡绑定](#双网卡绑定)
+    * [配置简单说明](#配置简单说明)
 
 <!-- vim-markdown-toc -->
 ## 查看版本
@@ -76,3 +78,73 @@ nameserver 8.8.8.8
 ```
 
 systemctl restart network#重启网络
+
+## 双网卡绑定
+vim   /etc/sysconfig/network/ifcfg-bond0
+```
+device='bond0'
+BOOTPROTO='static'
+BROADCAST='10.10.2.255'
+IPADDR='10.10.2.190'
+NETMASK='255.255.255.0'
+STARTMODE='onboot'
+BONDING_MASTER=yes
+BONDING_SLAVE_0='eth2'
+BONDING_SLAVE_1='eth3'
+BONDING_MODULE_OPTS='miimon=200 mode=1'
+```
+
+vim  /etc/sysconfig/network/ifcfg-eth2
+```
+DEVICE='eth2'
+BOOTPROTO='static'
+STARTMODE='onboot'
+```
+vim  /etc/sysconfig/network/ifcfg-eth3
+```
+DEVICE='eth3'
+BOOTPROTO='static'
+STARTMODE='onboot'
+```
+vim  /etc/sysconfig/network/routes
+```
+default 10.10.2.1
+```
+systemctrl restart network
+
+### 配置简单说明
+bond 模式说明
+> * mode=0：平衡负载模式，有自动备援，但需要”Switch”支援及设定。
+> * mode=1：自动备援模式，其中一条线若断线，其他线路将会自动备援。
+> * mode=6：平衡负载模式，有自动备援，不必”Switch”支援及设定。
+
+miimon 配置
+> * miimon 是链路监测的时间间隔单位是毫秒，miimon=100的意思就是，每100毫秒检测网卡和交换机之间是否连通，如不通则使用另外的链路。
+
+### 检查
+
+ifconfig 后 Mac 地址一样
+```
+bond0     Link encap:Ethernet  HWaddr 00:0C:29:3D:83:CA  
+          inet addr:10.20.129.191  Bcast:10.20.129.255  Mask:255.255.255.128
+          inet6 addr: fe80::20c:29ff:fe3d:83ca/64 Scope:Link
+          UP BROADCAST RUNNING 【MASTER】 MULTICAST  MTU:1500  Metric:1
+          RX packets:3652 errors:0 dropped:1222 overruns:0 frame:0
+          TX packets:1244 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:0 
+          RX bytes:303049 (295.9 Kb)  TX bytes:82553 (80.6 Kb)
+
+eth0      Link encap:Ethernet  HWaddr 00:0C:29:3D:83:CA  
+          UP BROADCAST RUNNING 【SLAVE】 MULTICAST  MTU:1500  Metric:1
+          RX packets:2432 errors:0 dropped:2 overruns:0 frame:0
+          TX packets:1244 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:190081 (185.6 Kb)  TX bytes:82553 (80.6 Kb)
+
+eth1      Link encap:Ethernet  HWaddr 00:0C:29:3D:83:CA  
+          UP BROADCAST RUNNING 【SLAVE】 MULTICAST  MTU:1500  Metric:1
+          RX packets:1220 errors:0 dropped:1220 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:112968 (110.3 Kb)  TX bytes:0 (0.0 b)
+```
