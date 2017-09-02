@@ -74,3 +74,8 @@ docker: relocation error: docker: symbol dm_task_get_info_with_deferred_remove, 
 
 原因：是因为libdevmapper版本太旧，需要update【yum install device-mapper-*】 
 ```
+
+### Alpine Linux 
+Alpine Linux 打出的包非常小
+
+Alpine Linux,一个只有5M的Docker镜像
