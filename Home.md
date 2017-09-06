@@ -45,6 +45,7 @@
 ## 数据库
 
 > * [mariadb](https://github.com/BillWang139967/op_practice_book/wiki/mariadb)
+> * [mysql](https://github.com/BillWang139967/op_practice_book/wiki/mysql)
 
 ## 存储
 > * [moosefs](https://github.com/BillWang139967/op_practice_book/wiki/moosefs)
