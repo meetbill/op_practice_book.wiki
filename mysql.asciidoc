@@ -105,6 +105,7 @@ mysql> flush privileges;
 ```
 [root@meetbill ~]# mysqld_multi --defaults-extra-file=/etc/my_multi.cnf --user=root --password=123456 stop 3307
 ```
+
 ## mysqldump参数之-A -B
 
 * -A 同参数--all-databases，备份所有库，并在备份文件中生成创建库的语句及use语句。这样方便恢复时不用创建指定数据库
