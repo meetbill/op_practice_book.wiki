@@ -45,13 +45,13 @@ innodb_force_recovery可以设置为1-6,大的数字包含前面所有数字的�
 * 2、创建数据文件目录
 ```
 #创建一个新的空数据库
-[root@test-206 ~]# mkdir /var/lib/mysql_3307
-[root@test-206 ~]# mysql_install_db --datadir=/var/lib/mysql_3307 --user=mysql
+[root@meetbill  ~]# mkdir /var/lib/mysql_3307
+[root@meetbill  ~]# mysql_install_db --datadir=/var/lib/mysql_3307 --user=mysql
 ```
 
 * 3、给数据文件赋予mysql用户与用户组
 ```
-[root@test-206 ~]# chown -R mysql.mysql /var/lib/mysql_3307
+[root@meetbill  ~]# chown -R mysql.mysql /var/lib/mysql_3307
 ```
 
 * 4、创建multi的配置cnf文件,用于启动这个mysql实例,/etc/my_multi.cnf
@@ -59,8 +59,8 @@ innodb_force_recovery可以设置为1-6,大的数字包含前面所有数字的�
 [mysqld_multi]
 mysqld     = /usr/bin/mysqld_safe
 mysqladmin = /usr/bin/mysqladmin
-user       = root　　　　#用于登陆和关闭此服务
-password   = 123456　　　#同上
+# user       = root　　　　#用于登陆和关闭此服务
+# password   = 123456　　　#同上
 
 [mysqld3307]
 socket     = /tmp/mysql_3307.sock
@@ -74,8 +74,34 @@ user       = mysql
 
 * 5、启动你的多实例
 ```
-[root@test-206 ~]# mysqld_multi --defaults-extra-file=/etc/my_multi.cnf start 3307
+[root@meetbill  ~]# mysqld_multi --defaults-extra-file=/etc/my_multi.cnf start 3307
 ```
 
 * 6、检查是否启动成功
 * 7、设置新的密码
+```
+[root@meetbill  ~]#  mysqladmin -uroot -S /tmp/mysql_3307.sock password 123456
+```
+
+* 8、登陆查看存储目录是否正确
+```
+[root@meetbill  ~]# mysql -uroot -S /tmp/mysql_3307.sock -p
+mysql> show variables like '%datadir%';
+```
+
+* 9、授权
+```
+[root@meetbill  ~]# mysql -uroot -S /tmp/mysql_3307.sock -p
+mysql> GRANT ALL PRIVILEGES ON *.* TO 'myuser'@'%' IDENTIFIED BY 'mypassword' WITH GRANT OPTION;
+mysql> GRANT ALL PRIVILEGES ON *.* TO 'myuser'@'127.0.0.1' IDENTIFIED BY 'mypassword' WITH GRANT OPTION;
+mysql> flush privileges;
+```
+* 10、登陆测试
+```
+[root@meetbill ~]# mysql -umyuser -pmypassword -h127.0.0.1 -P3307
+```
+
+* 11、关闭mysql
+```
+[root@meetbill ~]# mysqld_multi --defaults-extra-file=/etc/my_multi.cnf --user=root --password=123456 stop 3307
+```
