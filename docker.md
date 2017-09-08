@@ -96,3 +96,16 @@ root@runoob:~# docker images   runoob/ubuntu:v3
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 runoob/ubuntu       v3                  4e3b13c8a266        3 months ago        136.3 MB
 ```
+
+## docker 容器故障致无法启动解决实例
+docker zabbix-server 启动异常退出后，启动失败，，，解决的方法如下
+
+查找启动文件
+```
+root@ubuntu:~#find / -name 'docker-zabbix'
+/xxxx/subvolumes/2086357831.../bin/docker-zabbix
+/xxxx/subvolumes/080fd911a6.../bin/docker-zabbix
+/xxxx/subvolumes/87bb2f9818...-init/bin/docker-zabbix
+/xxxx/87bb2f98185649304c505.../bin/docker-zabbix
+```
+修改配置文件进行调试(多输出一些信息进行判断和调试)
