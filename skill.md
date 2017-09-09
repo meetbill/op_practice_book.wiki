@@ -16,3 +16,10 @@ ls -l /proc/process_pid/cwd 命令就可以看到了
 chmod 700 ~/.ssh
 chmod 600 ~/.ssh/authorized_keys
 ```
+
+## systemctl 文件位置
+
+* /etc/systemd/system      系统或用户提供的配置文件
+* /run/systemd/system      软件运行时生成的配置文件
+* /usr/lib/systemd/system  系统或第三方软件安装时添加的配置文件
+
