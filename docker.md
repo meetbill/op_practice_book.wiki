@@ -109,3 +109,16 @@ root@ubuntu:~#find / -name 'docker-zabbix'
 /xxxx/87bb2f98185649304c505.../bin/docker-zabbix
 ```
 修改配置文件进行调试(多输出一些信息进行判断和调试)
+
+### 启动容器失败
+提示如下
+```
+Error response from daemon: driver failed programming external connectivity on endpoint zabbix (f76e6128eb80f9b9b2a50bc8642d7d9d25dc491b58fcccadcc700943487960bd):  (iptables failed: iptables --wait -t nat -A DOCKER -p tcp -d 0/0 --dport 10080 -j DNAT --to-destination 172.17.0.11:80 ! -i docker0: iptables: No chain/target/match by that name.
+ (exit status 1))
+Error: failed to start containers: zabbix
+```
+解决方法
+```
+重启docker
+#systemctl restart docker
+```
