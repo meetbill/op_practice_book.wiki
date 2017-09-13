@@ -9,6 +9,7 @@
 * [双网卡绑定](#双网卡绑定)
     * [配置简单说明](#配置简单说明)
     * [检查](#检查)
+* [开机启动自启文件](开机启动自启文件)
 
 <!-- vim-markdown-toc -->
 ## 查看版本
@@ -148,4 +149,9 @@ eth1      Link encap:Ethernet  HWaddr 00:0C:29:3D:83:CA
           TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
           collisions:0 txqueuelen:1000 
           RX bytes:112968 (110.3 Kb)  TX bytes:0 (0.0 b)
+```
+
+# 开机启动自启文件
+```
+/etc/rc.d/after.local 
 ```
