@@ -122,3 +122,25 @@ Error: failed to start containers: zabbix
 重启docker
 #systemctl restart docker
 ```
+
+## centos7 上运行容器挂载卷没有写入权限
+
+在CentOS7中运行容器，发现挂载的本地目录在容器中没有执行权限，原因是CentOS7中的安全模块selinux把权限禁掉了，至少有以下三种方式解决挂载的目录没有权限的问题：
+
+1，在运行容器的时候，给容器加特权：
+
+示例：docker run -i -t --privileged=true -v /home/docs:/src waterchestnut/nodejs:0.12.0
+
+2，临时关闭selinux：
+
+示例：su -c "setenforce 0"
+
+之后执行：docker run -i -t -v /home/docs:/src waterchestnut/nodejs:0.12.0
+
+注意：之后要记得重新开启selinux，命令：su -c "setenforce 1"
+
+3，添加selinux规则，将要挂载的目录添加到白名单：
+
+示例：chcon -Rt svirt_sandbox_file_t /home/docs
+
+之后执行：docker run -i -t -v /home/docs:/src waterchestnut/nodejs:0.12.0
