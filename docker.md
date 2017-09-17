@@ -51,7 +51,8 @@ meetbill@Linux:~/mysql$ docker run -d \
 **永久更改**
 
 ```
-[root@meetbill ~]#sed -i '/net.ipv4.ip_forward/ s/\(.*= \).*/\11/' /etc/sysctl.conf
+[root@meetbill ~]#echo "net.ipv4.ip_forward=1" >> /etc/sysctl.conf
+[root@meetbill ~]#sysctl -p
 ```
 
 ## centos 6.5 上安装docker
