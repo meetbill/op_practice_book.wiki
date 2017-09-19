@@ -1,5 +1,14 @@
 # 常用技巧
 
+<!-- vim-markdown-toc GFM -->
+* [Linux](#linux)
+    * [查看某进程真正的当前目录地址](#查看某进程真正的当前目录地址)
+* [.ssh 目录权限](#ssh-目录权限)
+* [设置某普通用户的 uid/gid 为0](#设置某普通用户的-uidgid-为0)
+* [systemctl 文件位置](#systemctl-文件位置)
+
+<!-- vim-markdown-toc -->
+
 ## Linux
 
 ### 查看某进程真正的当前目录地址
