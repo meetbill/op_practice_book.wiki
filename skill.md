@@ -21,6 +21,7 @@ chmod 600 ~/.ssh/authorized_keys
 (1)修改/etc/passwd文件，将某用户的 uid/gid 设置为0
 (2)切换到/home目录
    chown 用户名:root -R 用户目录
+(3)检查用户目录权限是否为755
 ```
 不进行第二步的话，使用密钥登陆此用户，仍然需要输入密码(是个大坑)
 ## systemctl 文件位置
