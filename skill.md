@@ -16,10 +16,15 @@ ls -l /proc/process_pid/cwd 命令就可以看到了
 chmod 700 ~/.ssh
 chmod 600 ~/.ssh/authorized_keys
 ```
-
+## 设置某普通用户的 uid/gid 为0
+```
+(1)修改/etc/passwd文件，将某用户的 uid/gid 设置为0
+(2)切换到/home目录
+   chown 用户名:root -R 用户目录
+```
+不进行第二步的话，使用密钥登陆此用户，仍然需要输入密码(是个大坑)
 ## systemctl 文件位置
 
 * /etc/systemd/system      系统或用户提供的配置文件
 * /run/systemd/system      软件运行时生成的配置文件
 * /usr/lib/systemd/system  系统或第三方软件安装时添加的配置文件
-
