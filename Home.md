@@ -37,6 +37,10 @@
 > * [shell 加密](https://github.com/BillWang139967/op_practice_book/wiki/shell_encryption)
 > * [django](https://github.com/BillWang139967/op_practice_book/wiki/django)
 
+## 部署
+
+[部署时注意问题](https://github.com/BillWang139967/op_practice_book/wiki/deploy)
+
 ## 日常使用工具
 
 > * [IDC 机房测速](https://github.com/sivel/speedtest-cli)
