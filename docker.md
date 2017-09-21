@@ -33,28 +33,6 @@ meetbill@Linux:~/mysql$ docker run -d \
 
 ## 常见问题
 
-### ip转发功能
-
-创建容器的时候报错 WARNING: IPv4 forwarding is disabled. Networking will not work.
-
-**查看**
-```
-[root@meetbill ~]#sysctl net.ipv4.ip_forward
-```
-
-**临时更改**
-
-```
-[root@meetbill ~]#sysctl -w net.ipv4.ip_forward=1
-```
-
-**永久更改**
-
-```
-[root@meetbill ~]#echo "net.ipv4.ip_forward=1" >> /etc/sysctl.conf
-[root@meetbill ~]#sysctl -p
-```
-
 ## centos 6.5 上安装docker
 
 ```
