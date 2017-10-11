@@ -12,6 +12,9 @@
 > * [在线创建和删除raid0阵列](https://github.com/BillWang139967/op_practice_book/wiki/megacli03)
 > * [raid 和linux 磁盘顺序](https://github.com/BillWang139967/op_practice_book/wiki/raid_order)
 
+## 网络
+
+[交换机和路由器](https://github.com/BillWang139967/op_practice_book/wiki/switch_route)
 ## 系统
 
 > * [ubuntu常见问题](https://github.com/BillWang139967/op_practice_book/wiki/ubuntu)
