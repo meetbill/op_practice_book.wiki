@@ -31,7 +31,8 @@ Adapter 0: Device at Enclosure - 32, Slot - 3 is not found.
 ```
 
 像我新增加的硬盘就是 [32:2] 
-MegaCli操作1---创建与删除raid0
+
+# MegaCli操作1---创建raid0
 
 这里我的硬盘被标记为“Foreign”外来配置，要清除一下，不然会报下面这个错误：
 The specified physical disk does not have the appropriate attributes to complete 
@@ -71,7 +72,7 @@ Adapter 0: Configured the Adapter!!
 
 Exit Code: 0x00
 
-MegaCli操作1---创建与删除raid0
+# MegaCli操作1---删除raid0
 
 ## 删除阵列：
 ```
