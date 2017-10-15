@@ -72,7 +72,7 @@ Adapter 0: Configured the Adapter!!
 
 Exit Code: 0x00
 
-# MegaCli操作1---删除raid0
+# MegaCli操作2---删除raid0
 
 ## 删除阵列：
 ```
