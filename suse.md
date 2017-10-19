@@ -3,7 +3,9 @@
 <!-- vim-markdown-toc GFM -->
 * [查看版本](#查看版本)
 * [安装完后需要操作](#安装完后需要操作)
-* [suse 本地源](#suse-本地源)
+* [suse 仓库源](#suse-仓库源)
+    * [网络源](#网络源)
+    * [本地源](#本地源)
 * [文本界面与图形界面切换](#文本界面与图形界面切换)
 * [配置网络](#配置网络)
 * [双网卡绑定](#双网卡绑定)
@@ -34,7 +36,13 @@ sed -i 's/PasswordAuthentication no/PasswordAuthentication yes/' /etc/ssh/sshd_c
 systemctl restart sshd
 systemctl enable sshd
 ```
-## suse 本地源
+## suse 仓库源
+### 网络源
+```
+#  zypper ar -fc https://mirrors.ustc.edu.cn/opensuse/distribution/openSUSE-stable/repo/non-oss USTC:42.2:NON-OSS 
+#  zypper ar -fc https://mirrors.ustc.edu.cn/opensuse/distribution/openSUSE-stable/repo/oss USTC:42.2:OSS  # 安装源
+```
+### 本地源
 ```
 # 只下载包
 zypper install --download-only <packagename>
@@ -151,7 +159,7 @@ eth1      Link encap:Ethernet  HWaddr 00:0C:29:3D:83:CA
           RX bytes:112968 (110.3 Kb)  TX bytes:0 (0.0 b)
 ```
 
-# 开机启动自启文件
+## 开机启动自启文件
 ```
 /etc/rc.d/after.local 
 ```
