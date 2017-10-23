@@ -12,6 +12,7 @@
     * [配置简单说明](#配置简单说明)
     * [检查](#检查)
 * [开机启动自启文件](#开机启动自启文件)
+* [ntp](#ntp)
 
 <!-- vim-markdown-toc -->
 ## 查看版本
@@ -163,3 +164,6 @@ eth1      Link encap:Ethernet  HWaddr 00:0C:29:3D:83:CA
 ```
 /etc/rc.d/after.local 
 ```
+
+## ntp 
+[ntp 在suse 12 上启动失败或者卡住](https://www.suse.com/support/kb/doc/?id=7015867)
