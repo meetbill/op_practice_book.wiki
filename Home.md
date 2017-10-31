@@ -70,4 +70,5 @@
 [自动化运维](https://github.com/BillWang139967/op_practice_book/wiki/auto_op)
 
 ## 其他
-[添加项目readme表情](https://emojipedia.org/)
+> * [添加项目readme表情](https://emojipedia.org/)
+> * 端口转发工具 rinetd
