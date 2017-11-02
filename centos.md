@@ -19,3 +19,9 @@ EFI启动，安装的时候就需要建立 /boot/efi 分区
 使用`Disk Genius`可以直接打开虚拟硬盘文件并导出数据
 
 选择【硬盘】-->【打开虚拟硬盘文件】进行导出下数据
+
+### 4 Linux 开机提示 kernel panic - not syncing: Attempted to kill init!
+> * 开机到 grub 界面时按 e
+> * 选择 kernel 行按 e
+> * 在最后一行添加 enforcing=0 按回车保存退出
+> * 按 b 重启
