@@ -51,6 +51,7 @@
 
 > * [IDC 机房测速](https://github.com/sivel/speedtest-cli)
 > * [Vim IDE](https://github.com/BillWang139967/Vim)
+> * [日常使用工具](https://github.com/BillWang139967/op_practice_book/wiki/custom_tools)
 
 ## 数据库
 
