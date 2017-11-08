@@ -25,3 +25,32 @@ EFI启动，安装的时候就需要建立 /boot/efi 分区
 > * 选择 kernel 行按 e
 > * 在最后一行添加 enforcing=0 按回车保存退出
 > * 按 b 重启
+
+### messages 中报硬盘错误
+
+```
+...
+Nov  8 21:17:12 MDS1 kernel: ata1.00: status: { DRDY ERR }
+Nov  8 21:17:12 MDS1 kernel: ata1.00: error: { UNC }
+Nov  8 21:17:12 MDS1 kernel: ata1.00: configured for UDMA/133
+Nov  8 21:17:12 MDS1 kernel: ata1: EH complete
+Nov  8 21:17:12 MDS1 kernel: ata1.00: exception Emask 0x0 SAct 0x0 SErr 0x0 action 0x0
+Nov  8 21:17:12 MDS1 kernel: ata1.00: irq_stat 0x40000001
+Nov  8 21:17:12 MDS1 kernel: ata1.00: failed command: READ DMA
+Nov  8 21:17:12 MDS1 kernel: ata1.00: cmd c8/00:08:00:02:00/00:00:00:00:00/e0 tag 0 dma 4096 in
+Nov  8 21:17:12 MDS1 kernel:         res 51/40:08:00:02:00/00:00:00:00:00/40 Emask 0x9 (media error)
+Nov  8 21:17:12 MDS1 kernel: ata1.00: status: { DRDY ERR }
+Nov  8 21:17:12 MDS1 kernel: ata1.00: error: { UNC }
+Nov  8 21:17:12 MDS1 kernel: ata1.00: configured for UDMA/133
+Nov  8 21:17:12 MDS1 kernel: sd 2:0:0:0: [sdk] Unhandled sense code
+Nov  8 21:17:12 MDS1 kernel: sd 2:0:0:0: [sdk] Result: hostbyte=DID_OK driverbyte=DRIVER_SENSE
+Nov  8 21:17:12 MDS1 kernel: sd 2:0:0:0: [sdk] Sense Key : Medium Error [current] [descriptor]
+Nov  8 21:17:12 MDS1 kernel: Descriptor sense data with sense descriptors (in hex):
+Nov  8 21:17:12 MDS1 kernel:        72 03 11 04 00 00 00 0c 00 0a 80 00 00 00 00 00 
+Nov  8 21:17:12 MDS1 kernel:        00 00 02 00 
+Nov  8 21:17:12 MDS1 kernel: sd 2:0:0:0: [sdk] Add. Sense: Unrecovered read error - auto reallocate failed
+Nov  8 21:17:12 MDS1 kernel: sd 2:0:0:0: [sdk] CDB: Read(10): 28 00 00 00 02 00 00 00 08 00
+Nov  8 21:17:12 MDS1 kernel: Buffer I/O error on device sdk, logical block 64
+Nov  8 21:17:12 MDS1 kernel: ata1: EH complete
+...
+```
