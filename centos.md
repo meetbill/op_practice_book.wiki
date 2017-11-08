@@ -26,10 +26,9 @@ EFI启动，安装的时候就需要建立 /boot/efi 分区
 > * 在最后一行添加 enforcing=0 按回车保存退出
 > * 按 b 重启
 
-### messages 中报硬盘错误
+### 5 messages 中报硬盘错误
 
 ```
-...
 Nov  8 21:17:12 MDS1 kernel: ata1.00: status: { DRDY ERR }
 Nov  8 21:17:12 MDS1 kernel: ata1.00: error: { UNC }
 Nov  8 21:17:12 MDS1 kernel: ata1.00: configured for UDMA/133
@@ -52,5 +51,4 @@ Nov  8 21:17:12 MDS1 kernel: sd 2:0:0:0: [sdk] Add. Sense: Unrecovered read erro
 Nov  8 21:17:12 MDS1 kernel: sd 2:0:0:0: [sdk] CDB: Read(10): 28 00 00 00 02 00 00 00 08 00
 Nov  8 21:17:12 MDS1 kernel: Buffer I/O error on device sdk, logical block 64
 Nov  8 21:17:12 MDS1 kernel: ata1: EH complete
-...
 ```
