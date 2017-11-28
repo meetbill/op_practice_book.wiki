@@ -38,6 +38,7 @@
 
 > * [shell 加密](https://github.com/BillWang139967/op_practice_book/wiki/shell_encryption)
 > * [django](https://github.com/BillWang139967/op_practice_book/wiki/django)
+> * [REST](https://github.com/BillWang139967/op_practice_book/wiki/REST)
 
 ## web
 
