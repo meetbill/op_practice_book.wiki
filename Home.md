@@ -71,8 +71,4 @@
 [自动化运维](https://github.com/BillWang139967/op_practice_book/wiki/auto_op)
 
 ## 其他
-> * [添加项目readme表情](https://emojipedia.org/)
-> * 端口转发工具 rinetd
-> * smartctl
->   * 安装 yum install smartmontools
->   * smartctl 是对直通的硬盘进行检测，如果做了raid的话，需要通过storcli 查看逻辑磁盘下下硬盘device id
+[日常 mark](https://github.com/BillWang139967/op_practice_book/wiki/mark)
