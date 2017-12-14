@@ -41,6 +41,7 @@
 
 > * [shell 加密](https://github.com/BillWang139967/op_practice_book/wiki/shell_encryption)
 > * [django](https://github.com/BillWang139967/op_practice_book/wiki/django)
+> * [Virtualenv](https://github.com/BillWang139967/op_practice_book/wiki/python_Virtualenv)
 
 ## web
 
