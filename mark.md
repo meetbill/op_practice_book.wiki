@@ -8,3 +8,7 @@
 > * smartctl
 >   * 安装 yum install smartmontools
 >   * smartctl 是对直通的硬盘进行检测，如果做了raid的话，需要通过storcli 查看逻辑磁盘下下硬盘device id
+
+## 虚拟化
+
+> * [vsphere 6 安装](http://blog.51cto.com/wangchunhai/1607160)
