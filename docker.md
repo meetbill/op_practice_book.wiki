@@ -1,4 +1,17 @@
 # docker
+<!-- vim-markdown-toc GFM -->
+* [应用](#应用)
+    * [mysql](#mysql)
+* [centos 6.5 上安装docker](#centos-65-上安装docker)
+* [Alpine Linux](#alpine-linux)
+* [docker tag](#docker-tag)
+    * [语法](#语法)
+    * [实例](#实例)
+* [docker 容器故障致无法启动解决实例](#docker-容器故障致无法启动解决实例)
+    * [启动容器失败](#启动容器失败)
+* [centos7 上运行容器挂载卷没有写入权限](#centos7-上运行容器挂载卷没有写入权限)
+
+<!-- vim-markdown-toc -->
 
 Docker daemon日志的位置，根据系统不同各不相同。  
 * Ubuntu - /var/log/upstart/docker.log
@@ -31,8 +44,6 @@ meetbill@Linux:~/mysql$ docker run -d \
 > * -v $PWD/data:/var/lib/mysql：将主机当前目录下的data目录挂载到容器的/mysql_data
 > * -e MYSQL_ROOT_PASSWORD=123456：初始化root用户的密码
 
-## 常见问题
-
 ## centos 6.5 上安装docker
 
 ```
@@ -54,12 +65,12 @@ docker: relocation error: docker: symbol dm_task_get_info_with_deferred_remove, 
 原因：是因为libdevmapper版本太旧，需要update【yum install device-mapper-*】 
 ```
 
-### Alpine Linux 
+## Alpine Linux 
 Alpine Linux 打出的包非常小
 
 Alpine Linux,一个只有5M的Docker镜像
 
-### docker tag
+## docker tag
 
 docker tag : 标记本地镜像，将其归入某一仓库。
 
