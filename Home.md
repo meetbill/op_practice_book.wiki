@@ -74,5 +74,7 @@
 
 [自动化运维](https://github.com/BillWang139967/op_practice_book/wiki/auto_op)
 
+## 硬件
+[CPU](https://github.com/BillWang139967/op_practice_book/wiki/hardware)
 ## 其他
 [日常 mark](https://github.com/BillWang139967/op_practice_book/wiki/mark)
