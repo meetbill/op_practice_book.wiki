@@ -8,6 +8,24 @@
 * 文档使用 [vim ide](https://github.com/BillWang139967/Vim) 工具时保存时会自动更新目录
 * 文档标题不要使用 `xxxx:xxxxx` ，`xxxxx_xxxxx`形式标题，此形式创建的标题生成的目录无法进行跳转
 
+<!-- vim-markdown-toc GFM -->
+* [raid0 热插拔](#raid0-热插拔)
+* [网络](#网络)
+* [系统](#系统)
+* [命令](#命令)
+* [云计算](#云计算)
+* [编程](#编程)
+* [web](#web)
+* [部署](#部署)
+* [日常使用工具](#日常使用工具)
+* [数据库](#数据库)
+* [存储](#存储)
+* [日志相关](#日志相关)
+* [自动化运维](#自动化运维)
+* [硬件](#硬件)
+* [其他](#其他)
+
+<!-- vim-markdown-toc -->
 ## raid0 热插拔
 > * [raid](https://github.com/BillWang139967/op_practice_book/wiki/raid)
 > * [关机状态拔出单盘raid0的硬盘](https://github.com/BillWang139967/op_practice_book/wiki/megacli01)
