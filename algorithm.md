@@ -25,3 +25,18 @@ def median(data):
     half = len(data) // 2
     return (data[half] + data[~half])/2
 ```
+## 输入一个整数，输出该数二进制表示中1的个数。其中负数用补码表示。
+```
+def getOneCount(num):
+    if num > 0:
+        b_num=bin(b_num)
+        count = b_num.count('1')
+        print(b_num)
+        return count
+    elif num < 0:
+        b_num = bin(~num)
+        count = 8 - b_num.count('1')
+        return count
+    else:
+        return 0
+```
