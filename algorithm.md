@@ -18,3 +18,10 @@ def min(a, b):
     while b: a,b = b, a%b
     return c//a
 ```
+## 中位数
+```
+def median(data):
+    data.sort()
+    half = len(data) // 2
+    return (data[half] + data[~half])/2
+```
