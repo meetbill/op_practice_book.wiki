@@ -1,4 +1,3 @@
-
 <!-- vim-markdown-toc GFM -->
 * [1 求值](#1-求值)
     * [1.1 最大公约数](#11-最大公约数)
@@ -7,6 +6,7 @@
 * [2 输入一个整数，输出该数二进制表示中1的个数。其中负数用补码表示。](#2-输入一个整数输出该数二进制表示中1的个数其中负数用补码表示)
 * [3 排序](#3-排序)
     * [3.1 冒泡排序](#31-冒泡排序)
+* [4 多线程](#4-多线程)
 
 <!-- vim-markdown-toc -->
 ## 1 求值
@@ -70,4 +70,31 @@ def w_sort(nums):
 
 
 print w_sort(nums)
+```
+##  4 多线程
+
+多线程输出数组中的内容
+
+```
+import threading
+
+w=[1,2,3,4,5,6]
+
+def wang():
+    global w_flag
+    while w_flag != len(w):
+        print w[w_flag]
+        w_flag = w_flag +1
+
+
+if __name__ == "__main__":
+    global w_flag
+    w_flag=0
+    a=threading.Thread(target=wang)
+    a.start()
+    a1=threading.Thread(target=wang)
+    a1.start()
+    a2=threading.Thread(target=wang)
+    a2.start()
+
 ```
