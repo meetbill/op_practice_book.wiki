@@ -90,6 +90,7 @@
 > * [moosefs](https://github.com/BillWang139967/op_practice_book/wiki/moosefs)
 > * [ceph](https://github.com/BillWang139967/op_practice_book/wiki/ceph)
 > * [hadoop](https://github.com/BillWang139967/op_practice_book/wiki/hadoop)
+> * [灾难恢复](https://github.com/BillWang139967/op_practice_book/wiki/recovery)
 
 ## 日志相关
 > * [ELK](https://github.com/BillWang139967/op_practice_book/wiki/ELK)
