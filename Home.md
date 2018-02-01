@@ -55,7 +55,6 @@
 
 ## 云计算
 
-> * [docker](https://github.com/BillWang139967/op_practice_book/wiki/docker)
 > * [openstack](https://github.com/BillWang139967/openstack_install/wiki)
 
 ## 编程
