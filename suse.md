@@ -1,26 +1,33 @@
 # suse
 
 <!-- vim-markdown-toc GFM -->
-* [查看版本](#查看版本)
-* [安装完后需要操作](#安装完后需要操作)
-* [suse 仓库源](#suse-仓库源)
-    * [网络源](#网络源)
-    * [本地源](#本地源)
-* [文本界面与图形界面切换](#文本界面与图形界面切换)
-* [配置网络](#配置网络)
-* [双网卡绑定](#双网卡绑定)
-    * [配置简单说明](#配置简单说明)
-    * [检查](#检查)
-* [开机启动自启文件](#开机启动自启文件)
-* [ntp](#ntp)
+* [1 suse 基础](#1-suse-基础)
+    * [1.1 查看版本](#11-查看版本)
+    * [1.2 安装完后需要操作](#12-安装完后需要操作)
+    * [1.3 suse 仓库源](#13-suse-仓库源)
+        * [1.3.1 网络源](#131-网络源)
+        * [1.3.2 本地源](#132-本地源)
+    * [1.4 文本界面与图形界面切换](#14-文本界面与图形界面切换)
+    * [1.5 配置网络](#15-配置网络)
+    * [1.6 双网卡绑定](#16-双网卡绑定)
+        * [1.6.1 配置简单说明](#161-配置简单说明)
+        * [1.6.2 检查](#162-检查)
+    * [1.7 开机启动自启文件](#17-开机启动自启文件)
+* [2 常见问题及处理](#2-常见问题及处理)
+    * [2.1 ntp](#21-ntp)
+    * [2.2 进入单用户模式及修改密码](#22-进入单用户模式及修改密码)
+        * [2.2.1 进入单用户模式](#221-进入单用户模式)
+        * [2.2.2 修改密码](#222-修改密码)
 
 <!-- vim-markdown-toc -->
-## 查看版本
+
+# 1 suse 基础
+## 1.1 查看版本
 ```
 cat /etc/SuSE-release
 ```
 
-## 安装完后需要操作
+## 1.2 安装完后需要操作
 
 ```
 # 关闭防火墙
@@ -37,13 +44,13 @@ sed -i 's/PasswordAuthentication no/PasswordAuthentication yes/' /etc/ssh/sshd_c
 systemctl restart sshd
 systemctl enable sshd
 ```
-## suse 仓库源
-### 网络源
+## 1.3 suse 仓库源
+### 1.3.1 网络源
 ```
 #  zypper ar -fc https://mirrors.ustc.edu.cn/opensuse/distribution/openSUSE-stable/repo/non-oss USTC:42.2:NON-OSS 
 #  zypper ar -fc https://mirrors.ustc.edu.cn/opensuse/distribution/openSUSE-stable/repo/oss USTC:42.2:OSS  # 安装源
 ```
-### 本地源
+### 1.3.2 本地源
 ```
 # 只下载包
 zypper install --download-only <packagename>
@@ -59,14 +66,14 @@ find /var/cache/zypp/packages/ -name "*.rpm" |  xargs -i cp {} /tmp/meetbill/
 zypper ar file:///tmp/meetbill local-sles
 zypper install <packagename>
 ```
-## 文本界面与图形界面切换
+## 1.4 文本界面与图形界面切换
 ```
 开机为文本界面，由文本界面切换到图形界面
 方法 1：
 运行命令 #startx，需要先配置图形界面信息
 ```
 
-## 配置网络
+## 1.5 配置网络
 1、设置 ip 地址
 ```
 vi /etc/sysconfig/network/ifcfg-eth0   #编辑配置文件
@@ -90,7 +97,7 @@ nameserver 8.8.8.8
 
 systemctl restart network#重启网络
 
-## 双网卡绑定
+## 1.6 双网卡绑定
 vim   /etc/sysconfig/network/ifcfg-bond0
 ```
 device='bond0'
@@ -123,7 +130,7 @@ default 10.10.2.1
 ```
 systemctrl restart network
 
-### 配置简单说明
+### 1.6.1 配置简单说明
 bond 模式说明
 > * mode=0：平衡负载模式，有自动备援，但需要”Switch”支援及设定。
 > * mode=1：自动备援模式，其中一条线若断线，其他线路将会自动备援。
@@ -132,7 +139,7 @@ bond 模式说明
 miimon 配置
 > * miimon 是链路监测的时间间隔单位是毫秒，miimon=100的意思就是，每100毫秒检测网卡和交换机之间是否连通，如不通则使用另外的链路。
 
-### 检查
+### 1.6.2 检查
 
 ifconfig 后 Mac 地址一样
 ```
@@ -160,10 +167,25 @@ eth1      Link encap:Ethernet  HWaddr 00:0C:29:3D:83:CA
           RX bytes:112968 (110.3 Kb)  TX bytes:0 (0.0 b)
 ```
 
-## 开机启动自启文件
+## 1.7 开机启动自启文件
 ```
 /etc/rc.d/after.local 
 ```
-
-## ntp 
+# 2 常见问题及处理
+## 2.1 ntp 
 [ntp 在suse 12 上启动失败或者卡住](https://www.suse.com/support/kb/doc/?id=7015867)
+
+## 2.2 进入单用户模式及修改密码 
+
+env:Suse 12 企业版
+
+### 2.2.1 进入单用户模式
+> * 开机后按`e`
+> * 在 Linux 行最后添加 `init=/bin/bash`
+> * 按`F10`启动
+
+### 2.2.2 修改密码
+
+> * `#mount -o remount, rw /`
+> * passwd
+> * sudo reboot -f
