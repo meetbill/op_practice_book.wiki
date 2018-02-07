@@ -1,19 +1,5 @@
-## MySQL 相关
-
-<!-- vim-markdown-toc GFM -->
-* [1 日常使用](#1-日常使用)
-    * [1.1 读取 MYSQL 数据库中某个表的第一行和最后一行数据](#11-读取-mysql-数据库中某个表的第一行和最后一行数据)
-    * [1.2 mysqldump 参数之 A B](#12-mysqldump-参数之-a-b)
-    * [1.3 在 MySQL 数据库进行子查询](#13-在-mysql-数据库进行子查询)
-* [2 配置相关](#2-配置相关)
-    * [2.1 innodb_force_recovery 在 MySQL 中的用法](#21-innodb_force_recovery-在-mysql-中的用法)
-* [3 部署相关](#3-部署相关)
-    * [3.1 一台机器上启动多个 MySQL 实例](#31-一台机器上启动多个-mysql-实例)
-
-<!-- vim-markdown-toc -->
-
 ## 1 日常使用
-### 1.1 读取 MYSQL 数据库中某个表的第一行和最后一行数据
+### 1.1 读取 MySQL 数据库中某个表的第一行和最后一行数据
 
 读取第一行
 ```
@@ -137,4 +123,3 @@ mysql> flush privileges;
 ```
 [root@meetbill ~]# mysqld_multi --defaults-extra-file=/etc/my_multi.cnf --user=root --password=123456 stop 3307
 ```
-
