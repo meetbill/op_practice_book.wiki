@@ -6,94 +6,80 @@
 [运维的理解](https://github.com/BillWang139967/op_practice_book/wiki/op)
 
 
-编写文档时需要注意:
-* 打印成pdf时，每行英文字符为64，编写文档时要注意，减少错版现象
-* 文档使用 [vim ide](https://github.com/BillWang139967/Vim) 工具时保存时会自动更新目录
+编写文档时需要注意：
+* 打印成 pdf 时，每行英文字符为 64，编写文档时要注意，减少错版现象
+* 文档使用 [Vim IDE](https://github.com/BillWang139967/Vim) 工具时保存时会自动更新目录
 * 文档标题不要使用 `xxxx:xxxxx` ，`xxxxx_xxxxx`形式标题，此形式创建的标题生成的目录无法进行跳转
 
-<!-- vim-markdown-toc GFM -->
-* [raid0 热插拔](#raid0-热插拔)
-* [网络](#网络)
-* [系统](#系统)
-* [命令](#命令)
-* [云计算](#云计算)
-* [编程](#编程)
-* [web](#web)
-* [部署](#部署)
-* [日常使用工具](#日常使用工具)
-* [数据库](#数据库)
-* [存储](#存储)
-* [日志相关](#日志相关)
-* [硬件](#硬件)
-* [其他](#其他)
 
-<!-- vim-markdown-toc -->
-## raid0 热插拔
-> * [raid](https://github.com/BillWang139967/op_practice_book/wiki/raid)
-> * [关机状态拔出单盘raid0的硬盘](https://github.com/BillWang139967/op_practice_book/wiki/megacli01)
-> * [开机状态拔出单盘raid0的硬盘](https://github.com/BillWang139967/op_practice_book/wiki/megacli02)
-> * [在线创建和删除raid0阵列](https://github.com/BillWang139967/op_practice_book/wiki/megacli03)
-> * [raid 和linux 磁盘顺序](https://github.com/BillWang139967/op_practice_book/wiki/raid_order)
+## 1 Linux 篇
 
-## 网络
-
-[交换机和路由器](https://github.com/BillWang139967/op_practice_book/wiki/switch_route)
-## 系统
-
-> * [ubuntu常见问题](https://github.com/BillWang139967/op_practice_book/wiki/ubuntu)
-> * [windows](https://github.com/BillWang139967/op_practice_book/wiki/windows)
-> * [Centos](https://github.com/BillWang139967/op_practice_book/wiki/centos)
-> * [suse](https://github.com/BillWang139967/op_practice_book/wiki/suse)
+### 1.1 系统
+> * [Ubuntu 常见问题](https://github.com/BillWang139967/op_practice_book/wiki/ubuntu)
+> * [Windows](https://github.com/BillWang139967/op_practice_book/wiki/windows)
+> * [CentOS](https://github.com/BillWang139967/op_practice_book/wiki/centos)
+> * [SUSE](https://github.com/BillWang139967/op_practice_book/wiki/suse)
 > * [常用技巧](https://github.com/BillWang139967/op_practice_book/wiki/skill)
 
-## 命令
+### 1.2 网络
+[交换机和路由器](https://github.com/BillWang139967/op_practice_book/wiki/switch_route)
 
-> * [top和ps中的cpu含义](https://github.com/BillWang139967/op_practice_book/wiki/cpu_pstop)
+### 1.3 命令
+> * [top 和 ps 中的 cpu 含义](https://github.com/BillWang139967/op_practice_book/wiki/cpu_pstop)
 > * [避免’sudo echo x >’ 时’Permission denied’](https://github.com/BillWang139967/op_practice_book/wiki/sudo)
-> * [linux分卷压缩和解压命令](https://github.com/BillWang139967/op_practice_book/wiki/split)
+> * [Linux 分卷压缩和解压命令](https://github.com/BillWang139967/op_practice_book/wiki/split)
 
-## 云计算
+### 1.4 硬件
+[CPU](https://github.com/BillWang139967/op_practice_book/wiki/hardware)
 
-> * [openstack](https://github.com/BillWang139967/openstack_install/wiki)
+## 2 数据库篇
 
-## 编程
+> * [MariaDB](https://github.com/BillWang139967/op_practice_book/wiki/mariadb)
+> * [MySQL](https://github.com/BillWang139967/op_practice_book/wiki/mysql)
 
-> * shell
->   * [shell 常用方法](https://github.com/BillWang139967/op_practice_book/wiki/shell)
-> * [shell 加密](https://github.com/BillWang139967/op_practice_book/wiki/shell_encryption)
-> * [django](https://github.com/BillWang139967/op_practice_book/wiki/django)
+## 3 Web 篇
+
+> * [Django](https://github.com/BillWang139967/op_practice_book/wiki/django)
+> * [HTTPS](https://github.com/BillWang139967/op_practice_book/wiki/https)
+
+## 4 监控篇
+## 5 存储篇
+
+> * [Moosefs](https://github.com/BillWang139967/op_practice_book/wiki/moosefs)
+> * [Ceph](https://github.com/BillWang139967/op_practice_book/wiki/ceph)
+> * [Hadoop](https://github.com/BillWang139967/op_practice_book/wiki/hadoop)
+> * [灾难恢复](https://github.com/BillWang139967/op_practice_book/wiki/recovery)
+
+### 5.1 RAID
+> * [RAID](https://github.com/BillWang139967/op_practice_book/wiki/raid)
+> * [关机状态拔出单盘 RAID0 的硬盘](https://github.com/BillWang139967/op_practice_book/wiki/megacli01)
+> * [开机状态拔出单盘 RAID0 的硬盘](https://github.com/BillWang139967/op_practice_book/wiki/megacli02)
+> * [在线创建和删除 RAID0 阵列](https://github.com/BillWang139967/op_practice_book/wiki/megacli03)
+> * [RAID 和 Linux 磁盘顺序](https://github.com/BillWang139967/op_practice_book/wiki/raid_order)
+
+## 6 物理机云服务及虚拟化篇
+> * [OpenStack](https://github.com/BillWang139967/openstack_install/wiki)
+
+## 7 集群应用篇
+## 8 编程
+
+> * Shell
+>   * [Shell 常用方法](https://github.com/BillWang139967/op_practice_book/wiki/shell)
+> * [Shell 加密](https://github.com/BillWang139967/op_practice_book/wiki/shell_encryption)
 > * [Virtualenv](https://github.com/BillWang139967/op_practice_book/wiki/python_Virtualenv)
 > * [算法](https://github.com/BillWang139967/op_practice_book/wiki/algorithm)
 
-## web
+## 9 其他篇
 
-[https](https://github.com/BillWang139967/op_practice_book/wiki/https)
-
-## 部署
+### 9.1 部署
 
 [部署时注意问题](https://github.com/BillWang139967/op_practice_book/wiki/deploy)
 
-## 日常使用工具
-
-> * [IDC 机房测速](https://github.com/sivel/speedtest-cli)
-> * [Vim IDE](https://github.com/BillWang139967/Vim)
-> * [日常使用工具](https://github.com/BillWang139967/op_practice_book/wiki/custom_tools)
-
-## 数据库
-
-> * [mariadb](https://github.com/BillWang139967/op_practice_book/wiki/mariadb)
-> * [mysql](https://github.com/BillWang139967/op_practice_book/wiki/mysql)
-
-## 存储
-> * [moosefs](https://github.com/BillWang139967/op_practice_book/wiki/moosefs)
-> * [ceph](https://github.com/BillWang139967/op_practice_book/wiki/ceph)
-> * [hadoop](https://github.com/BillWang139967/op_practice_book/wiki/hadoop)
-> * [灾难恢复](https://github.com/BillWang139967/op_practice_book/wiki/recovery)
-
-## 日志相关
+### 9.2 日志相关
 > * [ELK](https://github.com/BillWang139967/op_practice_book/wiki/ELK)
 
-## 硬件
-[CPU](https://github.com/BillWang139967/op_practice_book/wiki/hardware)
-## 其他
-[日常 mark](https://github.com/BillWang139967/op_practice_book/wiki/mark)
+### 9.3 日常 Mark
+
+> * [日常 mark](https://github.com/BillWang139967/op_practice_book/wiki/mark)
+> * [IDC 机房测速](https://github.com/sivel/speedtest-cli)
+> * [日常使用工具](https://github.com/BillWang139967/op_practice_book/wiki/custom_tools)
