@@ -24,7 +24,6 @@
 * [数据库](#数据库)
 * [存储](#存储)
 * [日志相关](#日志相关)
-* [自动化运维](#自动化运维)
 * [硬件](#硬件)
 * [其他](#其他)
 
@@ -93,10 +92,6 @@
 
 ## 日志相关
 > * [ELK](https://github.com/BillWang139967/op_practice_book/wiki/ELK)
-
-## 自动化运维
-
-[自动化运维](https://github.com/BillWang139967/op_practice_book/wiki/auto_op)
 
 ## 硬件
 [CPU](https://github.com/BillWang139967/op_practice_book/wiki/hardware)
