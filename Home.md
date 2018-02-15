@@ -36,6 +36,7 @@
 
 > * [MariaDB](https://github.com/BillWang139967/op_practice_book/wiki/mariadb)
 > * [MySQL](https://github.com/BillWang139967/op_practice_book/wiki/mysql)
+> * [Redis](https://github.com/BillWang139967/op_practice_book/wiki/redis)
 
 ## 3 Web 篇
 
