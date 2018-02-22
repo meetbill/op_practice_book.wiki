@@ -71,6 +71,7 @@
 >   * [Virtualenv](https://github.com/BillWang139967/op_practice_book/wiki/python_Virtualenv)
 > * GO
 >   * [GO 安装](https://github.com/BillWang139967/op_practice_book/wiki/program_go_install)
+>   * [GO 编程规范](https://github.com/BillWang139967/op_practice_book/wiki/program_go_code)
 > * [算法](https://github.com/BillWang139967/op_practice_book/wiki/algorithm)
 
 ## 9 其他篇
