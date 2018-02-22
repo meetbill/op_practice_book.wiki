@@ -66,8 +66,11 @@
 
 > * Shell
 >   * [Shell 常用方法](https://github.com/BillWang139967/op_practice_book/wiki/shell)
-> * [Shell 加密](https://github.com/BillWang139967/op_practice_book/wiki/shell_encryption)
-> * [Virtualenv](https://github.com/BillWang139967/op_practice_book/wiki/python_Virtualenv)
+>   * [Shell 加密](https://github.com/BillWang139967/op_practice_book/wiki/shell_encryption)
+> * Python
+>   * [Virtualenv](https://github.com/BillWang139967/op_practice_book/wiki/python_Virtualenv)
+> * GO
+>   * [GO 安装](https://github.com/BillWang139967/op_practice_book/wiki/program_go_install)
 > * [算法](https://github.com/BillWang139967/op_practice_book/wiki/algorithm)
 
 ## 9 其他篇
