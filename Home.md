@@ -19,6 +19,7 @@
 > * [Windows](https://github.com/BillWang139967/op_practice_book/wiki/windows)
 > * [CentOS](https://github.com/BillWang139967/op_practice_book/wiki/centos)
 > * [SUSE](https://github.com/BillWang139967/op_practice_book/wiki/suse)
+> * [Mac](https://github.com/BillWang139967/op_practice_book/wiki/Mac)
 > * [常用技巧](https://github.com/BillWang139967/op_practice_book/wiki/skill)
 
 ### 1.2 网络
