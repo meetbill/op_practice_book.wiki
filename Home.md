@@ -29,6 +29,7 @@
 > * [top 和 ps 中的 cpu 含义](https://github.com/BillWang139967/op_practice_book/wiki/cpu_pstop)
 > * [避免’sudo echo x >’ 时’Permission denied’](https://github.com/BillWang139967/op_practice_book/wiki/sudo)
 > * [Linux 分卷压缩和解压命令](https://github.com/BillWang139967/op_practice_book/wiki/split)
+> * [sed 和 awk](https://github.com/BillWang139967/op_practice_book/wiki/sed_awk)
 
 ### 1.4 硬件
 [CPU](https://github.com/BillWang139967/op_practice_book/wiki/hardware)
