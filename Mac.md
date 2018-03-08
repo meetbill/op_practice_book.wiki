@@ -4,6 +4,8 @@
 > * 设置终端启动界面样式和默认样式
 > * 安装 Virtual box
 >   * 安装虚拟机后，安装驱动以自动适配分辨率【打开虚拟机】，设备(D) -> 安装增强功能(I)
+> * 安装 OmniGraffle 流程图
+>   * OmniGraffle7 注册码 Name: Appked SN: MFWG-GHEB-HYTW-CGHT-CSXU-QCNC-SXU 
 
 ### 其他配置
 
