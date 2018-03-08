@@ -21,3 +21,7 @@ sed -i "bs" 's/Atl/Dog/g' example.txt
 sed -i "" 's/Atl/Dog/g' example.txt  
 ```
 但是，不能省略。
+## 日常问题处理
+### outlook for mac 断电后重启，再次打开闪退
+
+按住键盘上的 option，然后点 outlook ，修复 database 就可以了
