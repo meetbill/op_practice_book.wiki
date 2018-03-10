@@ -39,7 +39,7 @@
 > * [MariaDB](https://github.com/BillWang139967/op_practice_book/wiki/mariadb)
 > * [MySQL](https://github.com/BillWang139967/op_practice_book/wiki/mysql)
 > * [Redis](https://github.com/BillWang139967/op_practice_book/wiki/redis)
->   * [缓存知识体系](https://raw.githubusercontent.com/BillWang139967/op_practice_book/master/images/db/cache.png
+>   * [缓存知识体系](https://raw.githubusercontent.com/BillWang139967/op_practice_book/master/images/db/cache.png)
 
 ## 3 Web 篇
 
