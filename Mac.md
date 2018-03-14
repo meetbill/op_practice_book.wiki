@@ -65,3 +65,8 @@ sed -i "" 's/Atl/Dog/g' example.txt
 ### outlook for mac 断电后重启，再次打开闪退
 
 按住键盘上的 option，然后点 outlook ，修复 database 就可以了
+
+## 快捷键
+### 切换屏幕
+Control + 箭头 → ←
+三指左右滑动
