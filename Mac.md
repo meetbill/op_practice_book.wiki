@@ -66,6 +66,10 @@ sed -i "" 's/Atl/Dog/g' example.txt
 
 按住键盘上的 option，然后点 outlook ，修复 database 就可以了
 
+### 网页上复制内容拷贝到 PPT 中
+
+“编辑”—“选择性粘贴”—“无格式文本”
+
 ## 快捷键
 ### 切换屏幕
 Control + 箭头 → ←
