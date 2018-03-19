@@ -1,13 +1,18 @@
-
 <!-- vim-markdown-toc GFM -->
 * [初始化](#初始化)
-	* [其他配置](#其他配置)
+	* [iTerm2 颜色配置](#iterm2-颜色配置)
+		* [步骤](#步骤)
+		* [说明](#说明)
+	* [ssh 配置](#ssh-配置)
 		* [保持](#保持)
 		* [重用](#重用)
 * [日常命令](#日常命令)
 	* [sed](#sed)
 * [日常问题处理](#日常问题处理)
 	* [outlook for mac 断电后重启，再次打开闪退](#outlook-for-mac-断电后重启再次打开闪退)
+	* [网页上复制内容拷贝到 PPT 中](#网页上复制内容拷贝到-ppt-中)
+* [快捷键](#快捷键)
+	* [切换屏幕](#切换屏幕)
 
 <!-- vim-markdown-toc -->
 
@@ -23,7 +28,56 @@
 > * 配置 rz，sz
 >   * 其一,不需要输入很长的命令和密码，直接使用rz,sz加文件名，就能实现文件的收发。速度还很快。
 >   * 其二,在中转了一台主机时，要在目标主机和本地主机之类，要传送文件，scp 相当的麻烦，需要输入多次命令用户密码.但 sz 直接可以穿透。
-### 其他配置
+### iTerm2 颜色配置
+#### 步骤
+1 将下面内容写入到 ~/.bash_profile 文件中
+```
+# ls
+CLICOLOR=1
+LSCOLORS=gxfxcxdxbxegedabagacad
+alias ls="ls -G"
+export PS1='\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;36m\]\w\[\033[00m\]\$'
+export TERM=xterm-color
+```
+2  重新读取配置文件
+```
+source ~/.bash_profile
+```
+#### 说明
+LSCOLORS是用来设置当CLICOLOR被启用后，各种文件类型的颜色。LSCOLORS的值中每两个字母为一组，分别设置某个文件类型的文字颜色和背景颜色。LSCOLORS中一共11组颜色设置，按照先后顺序，分别对以下的文件类型进行设置：
+> * directory
+> * symbolic link
+> * socket
+> * pipe
+> * executable
+> * block special
+> * character special
+> * executable with setuid bit set
+> * executable with setgid bit set
+> * directory writable to others, with sticky bit
+> * directory writable to others, without sticky bit
+
+LSCOLORS中，字母代表的颜色如下：
+> * a 黑色
+> * b 红色
+> * c 绿色
+> * d 棕色
+> * e 蓝色
+> * f 洋红色
+> * g 青色
+> * h 浅灰色
+> * A 黑色粗体
+> * B 红色粗体
+> * C 绿色粗体
+> * D 棕色粗体
+> * E 蓝色粗体
+> * F 洋红色粗体
+> * G 青色粗体
+> * H 浅灰色粗体
+> * x 系统默认颜色
+
+
+### ssh 配置
 
 连接外接的普通键盘时，”Windows” 键会被设置成 “Command（⌘）” 键，即，日常要进行复制粘贴时，需要使用 “Windows” 键进行使用
 
