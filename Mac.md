@@ -128,3 +128,5 @@ sed -i "" 's/Atl/Dog/g' example.txt
 ### 切换屏幕
 Control + 箭头 → ←
 三指左右滑动
+### 粘贴到剪切板
+> * cat ~/.ssh/id_rsa.pub | pbcopy
