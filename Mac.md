@@ -11,8 +11,10 @@
 * [日常问题处理](#日常问题处理)
 	* [outlook for mac 断电后重启，再次打开闪退](#outlook-for-mac-断电后重启再次打开闪退)
 	* [网页上复制内容拷贝到 PPT 中](#网页上复制内容拷贝到-ppt-中)
+	* [Mac 上压缩的包在 其他操作系统上解压时提示 Ignoring unknown](#mac-上压缩的包在-其他操作系统上解压时提示-ignoring-unknown)
 * [快捷键](#快捷键)
 	* [切换屏幕](#切换屏幕)
+	* [粘贴到剪切板](#粘贴到剪切板)
 
 <!-- vim-markdown-toc -->
 
@@ -123,6 +125,10 @@ sed -i "" 's/Atl/Dog/g' example.txt
 ### 网页上复制内容拷贝到 PPT 中
 
 “编辑”—“选择性粘贴”—“无格式文本”
+
+### Mac 上压缩的包在 其他操作系统上解压时提示 Ignoring unknown
+
+原因：Mac OS X 使用的是BSD tar，它会产生一些GNU tar无法识别的额外的信息，常见的linux发行版用的是GNU tar。
 
 ## 快捷键
 ### 切换屏幕
