@@ -91,3 +91,4 @@
 > * [日常 mark](https://github.com/BillWang139967/op_practice_book/wiki/mark)
 > * [IDC 机房测速](https://github.com/sivel/speedtest-cli)
 > * [日常使用工具](https://github.com/BillWang139967/op_practice_book/wiki/custom_tools)
+> * [编程相关书籍](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books-zh.md)
