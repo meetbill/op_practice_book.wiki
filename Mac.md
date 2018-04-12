@@ -34,11 +34,11 @@
 #### 步骤
 1 将下面内容写入到 ~/.bash_profile 文件中
 ```
-# ls
+export PS1='\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;36m\]\w\[\033[00m\]\$'
+# ls 下面配置可以登录远程服务器也生效
 CLICOLOR=1
 LSCOLORS=gxfxcxdxbxegedabagacad
 alias ls="ls -G"
-export PS1='\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;36m\]\w\[\033[00m\]\$'
 export TERM=xterm-color
 ```
 2  重新读取配置文件
