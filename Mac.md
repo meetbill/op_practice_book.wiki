@@ -1,21 +1,23 @@
 <!-- vim-markdown-toc GFM -->
+
 * [初始化](#初始化)
-	* [iTerm2 颜色配置](#iterm2-颜色配置)
-		* [步骤](#步骤)
-		* [说明](#说明)
-	* [ssh 配置](#ssh-配置)
-		* [保持](#保持)
-		* [重用](#重用)
-	* [文件夹配置文件自动排列](#文件夹配置文件自动排列)
+    * [iTerm2 颜色配置](#iterm2-颜色配置)
+        * [步骤](#步骤)
+        * [说明](#说明)
+    * [ssh 配置](#ssh-配置)
+        * [保持](#保持)
+        * [重用](#重用)
+    * [文件夹配置文件自动排列](#文件夹配置文件自动排列)
 * [日常命令](#日常命令)
-	* [sed](#sed)
+    * [sed](#sed)
 * [日常问题处理](#日常问题处理)
-	* [outlook for mac 断电后重启，再次打开闪退](#outlook-for-mac-断电后重启再次打开闪退)
-	* [网页上复制内容拷贝到 PPT 中](#网页上复制内容拷贝到-ppt-中)
-	* [Mac 上压缩的包在 其他操作系统上解压时提示 Ignoring unknown](#mac-上压缩的包在-其他操作系统上解压时提示-ignoring-unknown)
+    * [outlook for mac 断电后重启，再次打开闪退](#outlook-for-mac-断电后重启再次打开闪退)
+    * [网页上复制内容拷贝到 PPT 中](#网页上复制内容拷贝到-ppt-中)
+    * [Mac 上压缩的包在 其他操作系统上解压时提示 Ignoring unknown](#mac-上压缩的包在-其他操作系统上解压时提示-ignoring-unknown)
+    * [mac 下 ppt 打开后没有显示怎么办](#mac-下-ppt-打开后没有显示怎么办)
 * [快捷键](#快捷键)
-	* [切换屏幕](#切换屏幕)
-	* [粘贴到剪切板](#粘贴到剪切板)
+    * [切换屏幕](#切换屏幕)
+    * [粘贴到剪切板](#粘贴到剪切板)
 
 <!-- vim-markdown-toc -->
 
@@ -25,17 +27,17 @@
 > * 安装 Vim-ide
 > * 设置终端启动界面样式和默认样式
 > * 安装 Virtual box
->   * 安装虚拟机后，安装驱动以自动适配分辨率【打开虚拟机】，设备(D) -> 安装增强功能(I)
+>   * 安装虚拟机后，安装驱动以自动适配分辨率【打开虚拟机】，设备 (D) -> 安装增强功能 (I)
 > * 安装 OmniGraffle 流程图
 >   * OmniGraffle7 注册码 Name: Appked SN: MFWG-GHEB-HYTW-CGHT-CSXU-QCNC-SXU
 > * 配置 rz，sz
->   * 其一,不需要输入很长的命令和密码，直接使用rz,sz加文件名，就能实现文件的收发。速度还很快。
->   * 其二,在中转了一台主机时，要在目标主机和本地主机之类，要传送文件，scp 相当的麻烦，需要输入多次命令用户密码.但 sz 直接可以穿透。
+>   * 其一，不需要输入很长的命令和密码，直接使用 rz,sz 加文件名，就能实现文件的收发。速度还很快。
+>   * 其二，在中转了一台主机时，要在目标主机和本地主机之类，要传送文件，scp 相当的麻烦，需要输入多次命令用户密码. 但 sz 直接可以穿透。
 ### iTerm2 颜色配置
 #### 步骤
 1 将下面内容写入到 ~/.bash_profile 文件中
 ```
-export PS1='\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;36m\]\w\[\033[00m\]\$'
+export PS1='[[\033[01;32m\][u@\h\[\033[00m\]:[[\033[01;36m\][w\[\033[00m\]\$'
 # ls 下面配置可以登录远程服务器也生效
 CLICOLOR=1
 LSCOLORS=gxfxcxdxbxegedabagacad
@@ -47,7 +49,7 @@ export TERM=xterm-color
 source ~/.bash_profile
 ```
 #### 说明
-LSCOLORS是用来设置当CLICOLOR被启用后，各种文件类型的颜色。LSCOLORS的值中每两个字母为一组，分别设置某个文件类型的文字颜色和背景颜色。LSCOLORS中一共11组颜色设置，按照先后顺序，分别对以下的文件类型进行设置：
+LSCOLORS 是用来设置当 CLICOLOR 被启用后，各种文件类型的颜色。LSCOLORS 的值中每两个字母为一组，分别设置某个文件类型的文字颜色和背景颜色。LSCOLORS 中一共 11 组颜色设置，按照先后顺序，分别对以下的文件类型进行设置：
 > * directory
 > * symbolic link
 > * socket
@@ -60,7 +62,7 @@ LSCOLORS是用来设置当CLICOLOR被启用后，各种文件类型的颜色。L
 > * directory writable to others, with sticky bit
 > * directory writable to others, without sticky bit
 
-LSCOLORS中，字母代表的颜色如下：
+LSCOLORS 中，字母代表的颜色如下：
 > * a 黑色
 > * b 红色
 > * c 绿色
@@ -86,36 +88,36 @@ LSCOLORS中，字母代表的颜色如下：
 
 #### 保持
 
-用终端登录远程开发机coding，应该是大多数程序猿年复一年的工作，但悲剧的是终端会你跟美女测试聊天的一瞬间断开了，所幸的是ssh提供了连接保持 命令ServerAliveInterval，只需要新建文件~/.ssh/config并输入如下命令即可：
+用终端登录远程开发机 coding，应该是大多数程序猿年复一年的工作，但悲剧的是终端会你跟美女测试聊天的一瞬间断开了，所幸的是 ssh 提供了连接保持 命令 ServerAliveInterval，只需要新建文件~/.ssh/config 并输入如下命令即可：
 ```
 ServerAliveInterval 60
 ```
-这样ssh会每60秒发送一个KeepAlive请求，保证终端不会因为超时空闲而断开连接。
+这样 ssh 会每 60 秒发送一个 KeepAlive 请求，保证终端不会因为超时空闲而断开连接。
 #### 重用
 
-如果你用mac本的话，很不方便的是没有clone功能，新窗口时需要重新输入繁琐的用户名和密码，对于经常排查线上问题的程序猿来说是一件很悲催的事 情，同样幸运的是ssh提供了连接重用功能，这个功能的原理很简单，开一个ssh连接放在后台，以后再需要用ssh到同样的远程主机时，ssh会直接用这 个连接的socket文件，不再创建新的连接了，同理，也不需要进行用户身份验证了，是不是很happy，只需要新建文件~/.ssh/config并输 入如下命令即可：
+如果你用 mac 本的话，很不方便的是没有 clone 功能，新窗口时需要重新输入繁琐的用户名和密码，对于经常排查线上问题的程序猿来说是一件很悲催的事 情，同样幸运的是 ssh 提供了连接重用功能，这个功能的原理很简单，开一个 ssh 连接放在后台，以后再需要用 ssh 到同样的远程主机时，ssh 会直接用这 个连接的 socket 文件，不再创建新的连接了，同理，也不需要进行用户身份验证了，是不是很 happy，只需要新建文件~/.ssh/config 并输 入如下命令即可：
 
 ```
 Host *
 ControlMaster auto
 ControlPath ~/.ssh/master-%r@%h:%p
 ```
-保存后，在终端ssh登录远程主机后，会在~/.ssh下留下很多master-username@hostname文件，道理不言而喻。
+保存后，在终端 ssh 登录远程主机后，会在~/.ssh 下留下很多 master-username@hostname 文件，道理不言而喻。
 ### 文件夹配置文件自动排列
 
-打开finder，按上面这些按钮中【像齿轮的那个】，拉出菜单，选【查看显示选项】，里面可以选择【排列方式】。选好后，点最下面的【用作默认】
+打开 finder，按上面这些按钮中【像齿轮的那个】，拉出菜单，选【查看显示选项】，里面可以选择【排列方式】。选好后，点最下面的【用作默认】
 
 ## 日常命令
 ### sed
-今天用 Mac 用 sed 写几个文本替换，用 -i 参数原地替换，发现不行.
+今天用 Mac 用 sed 写几个文本替换，用 -i 参数原地替换，发现不行。
 
 `man sed`发现 `-i` 需要带一个字符串，用来备份源文件，这个字符串加在源文件名后面组成备份文件名。
 
-如果这个字符串长度为0，就是说是个空串，那么不备份。
+如果这个字符串长度为 0，就是说是个空串，那么不备份。
 ```
 sed -i "bs" 's/Atl/Dog/g' example.txt
 ```
-这样会生成一个example.txtbs的备份文件。
+这样会生成一个 example.txtbs 的备份文件。
 如果不备份，直接给个空
 ```
 sed -i "" 's/Atl/Dog/g' example.txt
@@ -132,7 +134,13 @@ sed -i "" 's/Atl/Dog/g' example.txt
 
 ### Mac 上压缩的包在 其他操作系统上解压时提示 Ignoring unknown
 
-原因：Mac OS X 使用的是BSD tar，它会产生一些GNU tar无法识别的额外的信息，常见的linux发行版用的是GNU tar。
+原因：Mac OS X 使用的是 BSD tar，它会产生一些 GNU tar 无法识别的额外的信息，常见的 linux 发行版用的是 GNU tar。
+
+### mac 下 ppt 打开后没有显示怎么办
+
+> * 1，打开 PPT 文件，如果看不见 PPT 界面，点击 PPT，桌面显示 powerpoint 窗口
+> * 2，在界面上边应该会显示 powerpoint 控制条，在窗口选项点击缩放窗口，
+> * 3，恭喜你，PPT 文件出来了
 
 ## 快捷键
 ### 切换屏幕
@@ -140,3 +148,4 @@ Control + 箭头 → ←
 三指左右滑动
 ### 粘贴到剪切板
 > * cat ~/.ssh/id_rsa.pub | pbcopy
+
