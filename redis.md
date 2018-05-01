@@ -20,7 +20,7 @@ Redis主从同步分三种：
 ```
 import redis
 from redis.exceptions import ConnectionError, RedisError, TimeoutError
-r = redis.StrictRedis(host='localhost', port=6379, db=0)
+r = redis.StrictRedis(host='localhost', port=6379, db=0,socket_timeout = 3)
 try:
     print r.set('foo', 'bar')
     print r.get('foo’)
