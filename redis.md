@@ -15,3 +15,11 @@ Redis主从同步分三种：
 >   * redis主将slave发送的offset之后的数据发给从；
 > * 3.长连接同步（正常情况）
 >   * redis主从维护一个长连接，redis主将所有写请求发给从；
+
+### python
+```
+import redis
+r = redis.StrictRedis(host='localhost', port=6379, db=0)
+r.set('foo', 'bar')
+r.get('foo')
+```
