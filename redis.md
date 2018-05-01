@@ -19,7 +19,11 @@ Redis主从同步分三种：
 ### python
 ```
 import redis
+from redis.exceptions import ConnectionError, RedisError, TimeoutError
 r = redis.StrictRedis(host='localhost', port=6379, db=0)
-r.set('foo', 'bar')
-r.get('foo')
+try:
+    print r.set('foo', 'bar')
+    print r.get('foo’)
+except (ConnectionError, TimeoutError) as e:
+    print e
 ```
