@@ -16,6 +16,10 @@ Redis主从同步分三种：
 > * 3.长连接同步（正常情况）
 >   * redis主从维护一个长连接，redis主将所有写请求发给从；
 
+### 慢查询日志
+
+`slowlog get 2`
+
 ### python
 ```
 import redis
