@@ -30,6 +30,7 @@
 > * [避免’sudo echo x >’ 时’Permission denied’](https://github.com/meetbill/op_practice_book/wiki/sudo)
 > * [Linux 分卷压缩和解压命令](https://github.com/meetbill/op_practice_book/wiki/split)
 > * [sed 和 awk](https://github.com/meetbill/op_practice_book/wiki/sed_awk)
+> * [tcpcopy](https://github.com/meetbill/op_practice_book/wiki/tcpcopy)
 
 ### 1.4 硬件
 [CPU](https://github.com/meetbill/op_practice_book/wiki/hardware)
