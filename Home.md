@@ -70,7 +70,7 @@
 ## 8 编程
 > * 软件工程
 >   * 一流代码的特性
->     * 高效（fast）
+>     * 高效（Fast）
 >     * 鲁棒（Solid and Robust）
 >     * 简洁（Maintainable and Simple）
 >     * 共享（Re-usable）
