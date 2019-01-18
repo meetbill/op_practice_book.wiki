@@ -34,3 +34,4 @@ except (ConnectionError, TimeoutError) as e:
 
 ### 阿里
 > * [阿里全球多活 redis](https://help.aliyun.com/document_detail/71881.html?spm=a2c4g.11186623.6.659.68cc7575dE514k)
+> * [阿里 DTS](https://help.aliyun.com/document_detail/26598.html?spm=a2c4g.11186623.6.549.c00b112c1vmZu0)
