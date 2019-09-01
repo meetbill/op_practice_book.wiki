@@ -108,5 +108,6 @@
 > * [IDC 机房测速](https://github.com/sivel/speedtest-cli)
 > * [日常使用工具](https://github.com/meetbill/op_practice_book/wiki/custom_tools)
 > * [编程相关书籍](https://github.com/EbookFoundation/free-programming-books/blob/master/free-programming-books-zh.md)
+> * StackStorm --- 是一个事件驱动的自动化引擎
 ## 10 读书篇
 > * [201 principles of software development](https://github.com/meetbill/op_practice_book/wiki/201)
