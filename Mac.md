@@ -157,4 +157,11 @@ Control + 箭头 → ←
 ### 粘贴到剪切板
 > * cat ~/.ssh/id_rsa.pub | pbcopy
 
+# Python 环境
+## 安装 pip
+
+> 安装好 Python 环境的本地都有 easy_install 执行程序，我们这里主要使用 easy_install 来安装。
+```
+sudo easy_install pip
+```
 
