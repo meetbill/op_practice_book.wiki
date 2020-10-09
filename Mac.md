@@ -164,4 +164,10 @@ Control + 箭头 → ←
 ```
 sudo easy_install pip
 ```
+## 安装 pytest
+```
+pip install pytest
+pip install mock
+```
+如果没有 pytest 命令，则使用 `python -m pytest`
 
