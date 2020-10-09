@@ -167,6 +167,7 @@ Control + 箭头 → ←
 ```
 sudo easy_install pip
 ```
+可以通过 pip list 查看当前安装的包
 ### 安装 pytest
 ```
 pip install pytest
