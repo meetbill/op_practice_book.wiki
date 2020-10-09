@@ -20,6 +20,9 @@
 * [快捷键](#快捷键)
     * [切换屏幕](#切换屏幕)
     * [粘贴到剪切板](#粘贴到剪切板)
+* [Python 环境](#python-环境)
+    * [安装 pip](#安装-pip)
+    * [安装 pytest](#安装-pytest)
 
 <!-- vim-markdown-toc -->
 
@@ -157,17 +160,16 @@ Control + 箭头 → ←
 ### 粘贴到剪切板
 > * cat ~/.ssh/id_rsa.pub | pbcopy
 
-# Python 环境
-## 安装 pip
+## Python 环境
+### 安装 pip
 
 > 安装好 Python 环境的本地都有 easy_install 执行程序，我们这里主要使用 easy_install 来安装。
 ```
 sudo easy_install pip
 ```
-## 安装 pytest
+### 安装 pytest
 ```
 pip install pytest
 pip install mock
 ```
 如果没有 pytest 命令，则使用 `python -m pytest`
-
