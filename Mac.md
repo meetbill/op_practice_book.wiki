@@ -177,6 +177,10 @@ https://stackoverflow.com/questions/17271319/how-do-i-install-pip-on-macos-or-os
 > * python get-pip.py
 ```
 
+重新打开个终端，如果发现本地没有 pip 命令，使用方式再执行下
+```
+sudo easy_install pip
+```
 
 ### 安装 pytest
 ```
