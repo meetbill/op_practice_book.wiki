@@ -161,13 +161,23 @@ Control + 箭头 → ←
 > * cat ~/.ssh/id_rsa.pub | pbcopy
 
 ## Python 环境
-### 安装 pip
+### 安装 pip 方式1(有时候会失败)
 
 > 安装好 Python 环境的本地都有 easy_install 执行程序，我们这里主要使用 easy_install 来安装。
 ```
 sudo easy_install pip
 ```
 可以通过 pip list 查看当前安装的包
+
+### 安装 pip 方式2
+https://stackoverflow.com/questions/17271319/how-do-i-install-pip-on-macos-or-os-x
+
+```
+> * curl  https://bootstrap.pypa.io/pip/2.7/get-pip.py -o get-pip.py
+> * python get-pip.py
+```
+
+
 ### 安装 pytest
 ```
 pip install pytest
