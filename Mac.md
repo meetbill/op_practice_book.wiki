@@ -205,3 +205,10 @@ cd git_repo（替换为项目名字）
 git remote add ${PWD##*/} git@github.com:meetbill/${PWD##*/}.git
 git push -u ${PWD##*/} master
 ```
+
+## 安装 brew
+
+> 国内源
+```
+/bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
+```
