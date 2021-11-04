@@ -194,3 +194,9 @@ sudo pip install autopep8
 ```
 autopep8.py --aggressive --in-place __init__.py
 ```
+> git tips
+```
+cd git_repo（替换为项目名字）
+git remote add ${PWD##*/} git@github.com:meetbill/${PWD##*/}.git
+git push -u ${PWD##*/} master
+```
