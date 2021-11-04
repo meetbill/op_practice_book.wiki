@@ -196,6 +196,11 @@ autopep8.py --aggressive --in-place __init__.py
 ```
 > git tips
 ```
+# key
+$ ssh-keygen -t rsa -C "meetbill@163.com"
+$ cat .ssh/id_rsa.pub
+
+
 cd git_repo（替换为项目名字）
 git remote add ${PWD##*/} git@github.com:meetbill/${PWD##*/}.git
 git push -u ${PWD##*/} master
