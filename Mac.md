@@ -182,10 +182,15 @@ https://stackoverflow.com/questions/17271319/how-do-i-install-pip-on-macos-or-os
 sudo easy_install pip
 ```
 
-### 安装 pytest
+### 安装 pytest/mock/autopep8
 ```
 sudo pip install pytest
 sudo pip install mock
 sudo pip install autopep8
 ```
 如果没有 pytest 命令，则使用 `python -m pytest`
+
+> autopep8
+```
+autopep8.py --aggressive --in-place __init__.py
+```
