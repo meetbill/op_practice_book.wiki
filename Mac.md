@@ -185,6 +185,7 @@ sudo easy_install pip
 ### 安装 pytest
 ```
 sudo pip install pytest
-pip install mock
+sudo pip install mock
+sudo pip install autopep8
 ```
 如果没有 pytest 命令，则使用 `python -m pytest`
